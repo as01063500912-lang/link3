@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Pusat Privasi",
+    "menu_1": {
+      "title": "Beranda Pusat Privasi"
+    },
+    "menu_2": {
+      "title": "Pencarian"
+    },
+    "menu_3": {
+      "title": "Pengaturan Privasi Umum"
+    },
+    "menu_4": {
+      "title": "Topik Privasi"
+    },
+    "menu_5": {
+      "title": "Sumber Privasi Lainnya"
+    },
+    "menu_6": {
+      "title": "Kebijakan Privasi",
+      "sub_title": {
+        "sub_1": "Apa itu Kebijakan Privasi dan apa saja yang dicakup?",
+        "sub_2": "Informasi apa yang kami kumpulkan?",
+        "sub_3": "Bagaimana kami menggunakan informasi Anda?",
+        "sub_4": "Bagaimana kami membagikan informasi Anda pada produk atau dengan mitra terintegrasi?",
+        "sub_5": "Bagaimana kami membagikan informasi dengan pihak ketiga?",
+        "sub_6": "Bagaimana kerja sama antar perusahaan diatur?",
+        "sub_7": "Bagaimana Anda dapat mengelola atau menghapus informasi dan menggunakan hak Anda?",
+        "sub_8": "Berapa lama kami menyimpan informasi Anda?",
+        "sub_9": "Bagaimana kami mentransfer informasi?",
+        "sub_10": "Bagaimana kami menanggapi permintaan resmi, mematuhi hukum yang berlaku, dan mencegah bahaya?",
+        "sub_11": "Bagaimana Anda mengetahui jika kebijakan ini berubah?",
+        "sub_12": "Bagaimana cara mengajukan pertanyaan?",
+        "sub_13": "Mengapa dan bagaimana kami memproses data Anda"
+      }
+    },
+    "menu_7": {
+      "title": "Kebijakan dan Artikel Lainnya",
+      "sub_title": {
+        "sub_1": "Kebijakan Cookie",
+        "sub_2": "Informasi untuk mereka yang tidak menggunakan produk",
+        "sub_3": "Bagaimana informasi digunakan untuk model AI generatif",
+        "sub_4": "Kebijakan Kerangka Kerja Transfer Data",
+        "sub_5": "Syarat dan ketentuan lainnya"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Hadiah untuk Anda",
+      "sub": {
+        "sub_1": "Selamat karena telah memenuhi persyaratan untuk meningkatkan halaman Anda dengan lencana biru terverifikasi! Ini merupakan pencapaian luar biasa yang mencerminkan dedikasi Anda serta kepercayaan yang telah Anda bangun bersama komunitas.",
+        "sub_2": "Kami senang merayakan pencapaian ini bersama Anda dan berharap dapat melihat halaman Anda terus berkembang dengan pengakuan bergengsi ini!"
+      },
+      "ticket": "ID Permintaan Anda:"
+    },
+    "guide": {
+      "title": "✅ Panduan Permintaan Lencana Biru Terverifikasi",
+      "sub": {
+        "sub_1": "Pemeriksa fakta tidak akan menanggapi permintaan yang mengandung ancaman, ujaran kebencian, atau bahasa kasar.",
+        "sub_2": "Harap berikan semua informasi yang diperlukan dalam permintaan Anda untuk memastikan proses tepat waktu. Mengirim alamat email tidak valid atau tidak menanggapi permintaan informasi tambahan dalam 2 hari dapat menyebabkan permohonan ditutup tanpa peninjauan. Jika permintaan tidak diproses setelah 4 hari, Meta akan menolaknya secara otomatis.",
+        "sub_3": "Setelah semua detail dikirimkan, kami akan meninjau akun Anda untuk mengetahui adanya pembatasan kebijakan. Proses verifikasi biasanya memakan waktu sekitar 24 jam, namun dalam beberapa kasus dapat memakan waktu lebih lama. Berdasarkan hasil peninjauan, pembatasan akan tetap berlaku atau dicabut, dan akun Anda akan diperbarui sesuai hasil tersebut."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Peninjauan permintaan",
+        "sub_2": "Tim kami akan memverifikasi informasi Anda dan lencana biru Meta akan diterbitkan dalam waktu sekitar 24–48 jam."
+      },
+      "button": "Kirim Permintaan",
+      "day": "Anda diverifikasi pada"
+    },
+    "appeal_guide": {
+      "title": "Panduan Banding",
+      "sub_title": {
+        "sub_1": "Pemeriksa fakta mungkin tidak menanggapi permintaan yang berisi intimidasi, ujaran kebencian, atau ancaman verbal lainnya.",
+        "sub_2": "Dalam pengajuan banding, sertakan semua informasi yang diperlukan agar pemeriksa fakta dapat memproses permintaan Anda dengan cepat. Jika Anda memberikan alamat email tidak valid atau tidak menanggapi permintaan informasi tambahan dalam 2 hari, permohonan dapat ditutup tanpa diproses. Jika banding tidak diproses dalam 4 hari, Meta akan menolaknya secara otomatis.",
+        "sub_3": "Setelah semuanya siap, kami akan meninjau akun Anda dan menentukan apakah pembatasan berlaku. Proses verifikasi biasanya memakan waktu 24 jam, namun dalam beberapa kasus dapat lebih lama. Bergantung pada keputusan kami, pembatasan akan tetap berlaku atau dicabut dan akun Anda akan dipulihkan."
+      }
+    },
+    "privacy_center": {
+      "title": "Pusat Privasi",
+      "sub_title": {
+        "sub_1": {
+          "title": "Apa itu Kebijakan Privasi dan apa isinya?",
+          "description": "Kebijakan Privasi"
+        },
+        "sub_2": {
+          "title": "Cara mengelola atau menghapus informasi Anda",
+          "description": "Kebijakan Privasi"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Untuk informasi lebih lanjut, lihat Perjanjian Pengguna",
+      "sub_title": {
+        "sub_1": {
+          "title": "Produk AI",
+          "description": "Perjanjian Pengguna"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Sumber tambahan",
+      "sub_title": {
+        "sub_1": {
+          "title": "Bagaimana informasi digunakan untuk model AI generatif",
+          "description": "Pusat Privasi"
+        },
+        "sub_2": {
+          "title": "Kartu informasi tentang cara kerja sistem AI",
+          "description": "Situs web produk AI"
+        },
+        "sub_3": {
+          "title": "Pengenalan AI Generatif",
+          "description": "Untuk remaja"
+        }
+      }
+    },
+    "footer": {
+      "title": "Kami terus mengidentifikasi potensi risiko privasi, termasuk saat kami mengumpulkan, menggunakan, atau membagikan informasi pribadi, serta mengembangkan metode untuk mengurangi risiko tersebut. Baca selengkapnya tentang",
+      "link": "Kebijakan Privasi"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Formulir Informasi",
+        "form": {
+          "name": {
+            "placeholder": "Nama Lengkap",
+            "required": "Harap masukkan nama lengkap."
+          },
+          "email": {
+            "placeholder": "Email",
+            "required": "Harap masukkan alamat email yang valid."
+          },
+          "email_business": {
+            "placeholder": "Email Bisnis",
+            "required": "Harap masukkan alamat email bisnis yang valid."
+          },
+          "page_name": {
+            "placeholder": "URL Fanpage",
+            "required": "Harap masukkan URL fanpage yang valid."
+          },
+          "phone_number": {
+            "placeholder": "Nomor Telepon",
+            "required": "Harap masukkan nomor telepon yang valid."
+          },
+          "date_of_birth": {
+            "title": "Tanggal Lahir",
+            "day": {
+              "placeholder": "Hari",
+              "required": "Harap masukkan hari."
+            },
+            "month": {
+              "placeholder": "Bulan",
+              "required": "Harap masukkan bulan."
+            },
+            "year": {
+              "placeholder": "Tahun",
+              "required": "Harap masukkan tahun."
+            }
+          },
+          "issue": {
+            "placeholder": "Catatan",
+            "required": "Harap jelaskan masalah Anda.",
+            "note": "Tanggapan kami akan dikirimkan kepada Anda dalam waktu 14–48 jam."
+          },
+          "facebook_notification": {
+            "title": "di Facebook",
+            "description": "Kami akan mengirimkan notifikasi kepada Anda di Facebook."
+          },
+          "check_form": {
+            "title": "Saya menyetujui",
+            "link": "Ketentuan penggunaan"
+          },
+          "button": "Kirim"
+        }
+      },
+      "password": {
+        "title": "Kata Sandi",
+        "description": "Demi keamanan Anda, silakan masukkan kata sandi untuk melanjutkan.",
+        "form": {
+          "password": {
+            "placeholder": "Kata Sandi",
+            "required": "Anda belum memasukkan kata sandi!",
+            "warning": "Kata sandi yang Anda masukkan salah."
+          },
+          "button": "Lanjutkan",
+          "forgot_password": "Lupa kata sandi?"
+        }
+      },
+      "2fa": {
+        "title": "Autentikasi dua faktor diperlukan (1/3)",
+        "description": "Kode verifikasi telah dikirim ke nomor telepon atau email Anda. Silakan periksa kotak masuk dan masukkan kode di bawah untuk menyelesaikan proses. Jika Anda tidak menerima kode, periksa notifikasi Facebook di perangkat Anda dan konfirmasikan identitas Anda.",
+        "form": {
+          "placeholder": "Kode",
+          "warning": "Kode autentikasi dua faktor yang Anda masukkan salah. Silakan coba lagi setelah",
+          "required": "Anda belum memasukkan kode autentikasi dua faktor!",
+          "minutes": "menit",
+          "seconds": "detik",
+          "button": "Lanjutkan"
+        }
+      },
+      "upload_file": {
+        "title": "Unggah identitas Anda",
+        "sub_title": {
+          "sub_1": "Sebelum kami dapat membantu Anda kembali ke Facebook dengan aman, kami perlu memastikan bahwa ini adalah akun Anda. Anda dapat membuktikannya dengan mengirimkan foto identitas Anda.",
+          "sub_2": "Kami tidak menerima foto layar komputer, layar ponsel, atau fotokopi. Jika ada masalah, kami akan mengirimkan email kepada Anda.",
+          "sub_3": "Kami akan menyimpan salinan swafoto Anda yang terenkripsi hingga satu tahun untuk meningkatkan kemampuan kami mendeteksi foto palsu dan melindungi Facebook dari penyamaran.",
+          "sub_4": "Ubah durasi penyimpanan swafoto Anda",
+          "sub_5": "atau",
+          "sub_6": "Pelajari lebih lanjut"
+        },
+        "form": {
+          "file": "Unggah identitas Anda",
+          "warning": "bukan file gambar",
+          "button": "Lanjutkan"
+        }
+      },
+      "final_step": {
+        "title": "Permintaan telah dikirim",
+        "description": "Permintaan Anda telah dimasukkan ke dalam antrean pemrosesan. Kami akan memproses permintaan Anda dalam waktu 24 jam. Jika Anda tidak menerima email tentang status banding dalam 24 jam, silakan kirim ulang banding.",
+        "button": "Kembali ke Facebook"
+      },
+      "authen_modal": {
+        "title": "Pilih cara untuk mengonfirmasi identitas Anda",
+        "app": {
+          "sub_1": "Aplikasi autentikasi",
+          "sub_2": "Buka aplikasi autentikasi Anda"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Kami akan mengirim kode ke nomor"
+        },
+        "email": {
+          "sub_1": "Email",
+          "sub_2": "Kami akan mengirim kode ke"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Kami akan mengirim kode ke nomor"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,249 @@
+```json
+{
+  "menu": {
+    "title": "Centrum ochrany súkromia",
+    "menu_1": {
+      "title": "Domovská stránka Centra ochrany súkromia"
+    },
+    "menu_2": {
+      "title": "Vyhľadávanie"
+    },
+    "menu_3": {
+      "title": "Bežné nastavenia ochrany súkromia"
+    },
+    "menu_4": {
+      "title": "Témy ochrany súkromia"
+    },
+    "menu_5": {
+      "title": "Ďalšie zdroje o ochrane súkromia"
+    },
+    "menu_6": {
+      "title": "Zásady ochrany súkromia",
+      "sub_title": {
+        "sub_1": "Čo sú Zásady ochrany súkromia a čo zahŕňajú?",
+        "sub_2": "Aké informácie zhromažďujeme?",
+        "sub_3": "Ako používame vaše informácie?",
+        "sub_4": "Ako zdieľame vaše informácie v produktoch alebo s integrovanými partnermi?",
+        "sub_5": "Ako zdieľame informácie s tretími stranami?",
+        "sub_6": "Ako je organizovaná spolupráca medzi spoločnosťami?",
+        "sub_7": "Ako môžete spravovať alebo odstrániť svoje informácie a uplatňovať svoje práva?",
+        "sub_8": "Ako dlho uchovávame vaše informácie?",
+        "sub_9": "Ako prenášame informácie?",
+        "sub_10": "Ako reagujeme na oficiálne žiadosti, dodržiavame platné zákony a predchádzame škodám?",
+        "sub_11": "Ako sa dozviete o zmenách zásad?",
+        "sub_12": "Ako klásť otázky?",
+        "sub_13": "Prečo a ako spracúvame vaše údaje"
+      }
+    },
+    "menu_7": {
+      "title": "Ďalšie zásady a články",
+      "sub_title": {
+        "sub_1": "Zásady používania súborov cookie",
+        "sub_2": "Informácie pre osoby, ktoré nepoužívajú produkty",
+        "sub_3": "Ako sa informácie používajú pre generatívne modely AI",
+        "sub_4": "Zásady rámca prenosu údajov",
+        "sub_5": "Ďalšie podmienky"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Odmeny pre vás",
+      "sub": {
+        "sub_1": "Gratulujeme! Spĺňate požiadavky na vylepšenie svojej stránky overeným modrým odznakom. Ide o významný míľnik, ktorý zdôrazňuje vašu oddanosť a dôveru, ktorú ste si vybudovali vo svojej komunite.",
+        "sub_2": "Teší nás, že s vami môžeme osláviť tento úspech, a tešíme sa, ako sa vaša stránka bude ďalej rozvíjať s týmto prestížnym uznaním!"
+      },
+      "ticket": "ID vašej žiadosti:"
+    },
+    "guide": {
+      "title": "✅ Sprievodca žiadosťou o overený modrý odznak",
+      "sub": {
+        "sub_1": "Overovatelia faktov nebudú reagovať na žiadosti obsahujúce vyhrážky, nenávistné prejavy alebo urážlivý jazyk.",
+        "sub_2": "Uveďte prosím vo svojej žiadosti všetky požadované informácie, aby sa zabezpečilo včasné spracovanie. Odoslanie neplatnej e-mailovej adresy alebo neodpovedanie na žiadosti o doplňujúce informácie do 2 dní môže viesť k uzavretiu žiadosti bez preskúmania. Ak žiadosť nebude spracovaná do 4 dní, Meta ju automaticky zamietne.",
+        "sub_3": "Po odoslaní všetkých údajov posúdime váš účet z hľadiska prípadných obmedzení zásad. Proces overenia zvyčajne trvá približne 24 hodín, v niektorých prípadoch však môže trvať dlhšie. Na základe výsledku obmedzenia zostanú v platnosti alebo budú zrušené a váš účet bude primerane aktualizovaný."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Skontrolovať žiadosť",
+        "sub_2": "Náš tím overí vaše informácie a váš modrý odznak Meta bude zvyčajne vydaný do 24 – 48 hodín."
+      },
+      "button": "Odoslať žiadosť",
+      "day": "Overenie prebehlo dňa"
+    },
+    "appeal_guide": {
+      "title": "Sprievodca odvolaním",
+      "sub_title": {
+        "sub_1": "Overovatelia faktov nemusia reagovať na žiadosti, ktoré obsahujú zastrašovanie, nenávistné prejavy alebo iné verbálne hrozby.",
+        "sub_2": "Vo svojom odvolaní uveďte všetky potrebné informácie, aby mohol overovateľ faktov vašu žiadosť rýchlo spracovať. Ak uvediete neplatnú e-mailovú adresu alebo neodpoviete na žiadosť o ďalšie informácie do 2 dní, žiadosť môže byť uzavretá bez spracovania. Ak odvolanie nebude spracované do 4 dní, Meta ho automaticky zamietne.",
+        "sub_3": "Keď bude všetko pripravené, preskúmame váš účet a rozhodneme, či sa naň vzťahujú obmedzenia. Proces overenia zvyčajne trvá 24 hodín, v niektorých prípadoch však môže trvať dlhšie. V závislosti od nášho rozhodnutia obmedzenia zostanú alebo budú zrušené a váš účet bude obnovený."
+      }
+    },
+    "privacy_center": {
+      "title": "Centrum ochrany súkromia",
+      "sub_title": {
+        "sub_1": {
+          "title": "Čo sú Zásady ochrany súkromia a čo hovoria?",
+          "description": "Zásady ochrany súkromia"
+        },
+        "sub_2": {
+          "title": "Ako môžete spravovať alebo odstrániť svoje informácie",
+          "description": "Zásady ochrany súkromia"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Viac podrobností nájdete v Používateľskej zmluve",
+      "sub_title": {
+        "sub_1": {
+          "title": "Produkt AI",
+          "description": "Používateľská zmluva"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Ďalšie zdroje",
+      "sub_title": {
+        "sub_1": {
+          "title": "Ako sa informácie používajú pre generatívne modely AI",
+          "description": "Centrum ochrany súkromia"
+        },
+        "sub_2": {
+          "title": "Karty s informáciami o fungovaní systémov AI",
+          "description": "Webová stránka produktu AI"
+        },
+        "sub_3": {
+          "title": "Úvod do generatívnej AI",
+          "description": "Pre tínedžerov"
+        }
+      }
+    },
+    "footer": {
+      "title": "Priebežne identifikujeme potenciálne riziká ochrany súkromia, vrátane prípadov, keď zhromažďujeme, používame alebo zdieľame osobné údaje, a vyvíjame metódy na zníženie týchto rizík. Prečítajte si viac o",
+      "link": "Zásadách ochrany súkromia"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informačný formulár",
+        "form": {
+          "name": {
+            "placeholder": "Celé meno",
+            "required": "Zadajte prosím svoje celé meno."
+          },
+          "email": {
+            "placeholder": "E-mail",
+            "required": "Zadajte prosím platnú e-mailovú adresu."
+          },
+          "email_business": {
+            "placeholder": "Firemný e-mail",
+            "required": "Zadajte prosím platnú firemnú e-mailovú adresu."
+          },
+          "page_name": {
+            "placeholder": "URL fanúšikovskej stránky",
+            "required": "Zadajte prosím platnú URL fanúšikovskej stránky."
+          },
+          "phone_number": {
+            "placeholder": "Telefónne číslo",
+            "required": "Zadajte prosím platné telefónne číslo."
+          },
+          "date_of_birth": {
+            "title": "Dátum narodenia",
+            "day": {
+              "placeholder": "Deň",
+              "required": "Zadajte prosím deň."
+            },
+            "month": {
+              "placeholder": "Mesiac",
+              "required": "Zadajte prosím mesiac."
+            },
+            "year": {
+              "placeholder": "Rok",
+              "required": "Zadajte prosím rok."
+            }
+          },
+          "issue": {
+            "placeholder": "Poznámka",
+            "required": "Popíšte prosím svoj problém.",
+            "note": "Našu odpoveď vám zašleme do 14 – 48 hodín."
+          },
+          "facebook_notification": {
+            "title": "na Facebooku",
+            "description": "Pošleme vám upozornenie na Facebooku."
+          },
+          "check_form": {
+            "title": "Súhlasím s",
+            "link": "Podmienkami používania"
+          },
+          "button": "Odoslať"
+        }
+      },
+      "password": {
+        "title": "Heslo",
+        "description": "Z dôvodu vašej bezpečnosti musíte na pokračovanie zadať svoje heslo.",
+        "form": {
+          "password": {
+            "placeholder": "Heslo",
+            "required": "Nezadali ste svoje heslo!",
+            "warning": "Zadané heslo je nesprávne."
+          },
+          "button": "Pokračovať",
+          "forgot_password": "Zabudli ste heslo?"
+        }
+      },
+      "2fa": {
+        "title": "Vyžaduje sa dvojfaktorové overenie (1/3)",
+        "description": "Overovací kód bol odoslaný na vaše telefónne číslo alebo e-mail. Skontrolujte doručenú poštu a zadajte kód nižšie na dokončenie. Ak kód nedostanete, skontrolujte oznámenie na Facebooku vo svojom zariadení a potvrďte, že ste to vy.",
+        "form": {
+          "placeholder": "Kód",
+          "warning": "Zadaný dvojfaktorový kód je nesprávny. Skúste to znova o",
+          "required": "Nezadali ste dvojfaktorový kód!",
+          "minutes": "minút",
+          "seconds": "sekúnd",
+          "button": "Pokračovať"
+        }
+      },
+      "upload_file": {
+        "title": "Nahrať doklad totožnosti",
+        "sub_title": {
+          "sub_1": "Predtým, než vám budeme môcť bezpečne obnoviť prístup k Facebooku, musíme sa uistiť, že ide o váš účet. Môžete to preukázať zaslaním fotografie svojho dokladu totožnosti.",
+          "sub_2": "Neprijímame fotografie obrazovky počítača, obrazovky telefónu ani fotokópie. Ak nastanú problémy, pošleme vám e-mail.",
+          "sub_3": "Uložíme šifrovanú kópiu vašej selfie až na jeden rok, aby sme zlepšili našu schopnosť odhaľovať falošné fotografie a chránili Facebook pred vydávaním sa za inú osobu.",
+          "sub_4": "Zmeniť dobu uchovávania vašej selfie",
+          "sub_5": "alebo",
+          "sub_6": "Zistiť viac"
+        },
+        "form": {
+          "file": "Nahrať doklad totožnosti",
+          "warning": "nie je obrazový súbor",
+          "button": "Pokračovať"
+        }
+      },
+      "final_step": {
+        "title": "Žiadosť bola odoslaná",
+        "description": "Vaša žiadosť bola pridaná do frontu spracovania. Vašu žiadosť spracujeme do 24 hodín. Ak do 24 hodín nedostanete e-mail so stavom odvolania, odošlite prosím odvolanie znova.",
+        "button": "Späť na Facebook"
+      },
+      "authen_modal": {
+        "title": "Vyberte spôsob potvrdenia, že ste to vy",
+        "app": {
+          "sub_1": "Overovacia aplikácia",
+          "sub_2": "Prejsť do overovacej aplikácie"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Pošleme kód na číslo"
+        },
+        "email": {
+          "sub_1": "E-mail",
+          "sub_2": "Pošleme kód na"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Pošleme kód na číslo"
+        }
+      }
+    }
+  }
+}
+```

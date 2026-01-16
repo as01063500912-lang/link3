@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Persónuverndarmiðstöð",
+    "menu_1": {
+      "title": "Heim Persónuverndarmiðstöðvar"
+    },
+    "menu_2": {
+      "title": "Leit"
+    },
+    "menu_3": {
+      "title": "Algengar persónuverndarstillingar"
+    },
+    "menu_4": {
+      "title": "Persónuverndarefni"
+    },
+    "menu_5": {
+      "title": "Fleiri persónuverndarauðlindir"
+    },
+    "menu_6": {
+      "title": "Persónuverndarstefna",
+      "sub_title": {
+        "sub_1": "Hvað er persónuverndarstefnan og hvað nær hún yfir?",
+        "sub_2": "Hvaða upplýsingar söfnum við?",
+        "sub_3": "Hvernig notum við upplýsingarnar þínar?",
+        "sub_4": "Hvernig deilum við upplýsingum þínum á vörum eða með samþættum samstarfsaðilum?",
+        "sub_5": "Hvernig deilum við upplýsingum með þriðju aðilum?",
+        "sub_6": "Hvernig er samstarfi milli fyrirtækja háttað?",
+        "sub_7": "Hvernig geturðu stjórnað eða eytt upplýsingum þínum og nýtt réttindi þín?",
+        "sub_8": "Hversu lengi geymum við upplýsingarnar þínar?",
+        "sub_9": "Hvernig flytjum við upplýsingar?",
+        "sub_10": "Hvernig bregðumst við við opinberum beiðnum, fylgjum gildandi lögum og komum í veg fyrir skaða?",
+        "sub_11": "Hvernig færðu að vita þegar stefnan breytist?",
+        "sub_12": "Hvernig er hægt að spyrja spurninga?",
+        "sub_13": "Af hverju og hvernig vinnum við með gögnin þín"
+      }
+    },
+    "menu_7": {
+      "title": "Aðrar stefnur og greinar",
+      "sub_title": {
+        "sub_1": "Vefkökustefna",
+        "sub_2": "Upplýsingar fyrir þá sem nota ekki vörur",
+        "sub_3": "Hvernig upplýsingar eru notaðar fyrir gervigreindarlíkön",
+        "sub_4": "Stefna um gagnaflutningsramma",
+        "sub_5": "Önnur skilmálar og skilyrði"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Verðlaun fyrir þig",
+      "sub": {
+        "sub_1": "Til hamingju með að hafa uppfyllt skilyrðin til að uppfæra síðuna þína með staðfestu bláu merki! Þetta er ótrúlegur áfangi sem undirstrikar hollustu þína og traustið sem þú hefur byggt upp með samfélaginu þínu.",
+        "sub_2": "Við erum spennt að fagna þessum árangri með þér og hlökkum til að sjá síðuna þína halda áfram að vaxa undir þessari virtu viðurkenningu!"
+      },
+      "ticket": "Beiðnin þín auðkenni:"
+    },
+    "guide": {
+      "title": "✅ Leiðbeiningar um beiðni um blátt staðfestingarmerki",
+      "sub": {
+        "sub_1": "Staðreyndaprófarar munu ekki svara beiðnum sem innihalda hótanir, hatursorðræðu eða móðgandi orðalag.",
+        "sub_2": "Vinsamlegast gefðu upp allar nauðsynlegar upplýsingar í beiðninni þinni til að tryggja tímanlega afgreiðslu. Að senda inn ógilt netfang eða svara ekki beiðnum um viðbótarupplýsingar innan 2 daga getur leitt til þess að umsókninni verði lokað án yfirferðar. Ef beiðnin er óafgreidd eftir 4 daga mun Meta sjálfkrafa hafna henni.",
+        "sub_3": "Þegar allar upplýsingar hafa verið sendar munum við meta reikninginn þinn með tilliti til stefnu- eða takmarkana. Staðfestingarferlið tekur yfirleitt um 24 klukkustundir en getur tekið lengri tíma í sumum tilvikum. Byggt á niðurstöðu yfirferðar munu takmarkanir annaðhvort haldast eða verða afléttar og reikningurinn þinn uppfærður í samræmi við það."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Endurskoðunarbeiðni",
+        "sub_2": "Teymið okkar mun staðfesta upplýsingarnar þínar og Meta bláa merkið ætti að vera gefið út innan um 24–48 klukkustunda."
+      },
+      "button": "Senda beiðni",
+      "day": "Þú varst staðfest(ur) þann"
+    },
+    "appeal_guide": {
+      "title": "Leiðbeiningar um áfrýjun",
+      "sub_title": {
+        "sub_1": "Staðreyndaprófarar svara hugsanlega ekki beiðnum sem innihalda hótanir, hatursorðræðu eða munnlegar ógnanir.",
+        "sub_2": "Í áfrýjuninni skaltu láta fylgja allar nauðsynlegar upplýsingar til að flýta fyrir afgreiðslu. Ef þú gefur upp ógilt netfang eða svarar ekki beiðni um frekari upplýsingar innan 2 daga getur umsókninni verið lokað án afgreiðslu. Ef áfrýjunin er ekki afgreidd innan 4 daga mun Meta sjálfkrafa hafna henni.",
+        "sub_3": "Þegar allt er tilbúið munum við fara yfir reikninginn þinn og ákveða hvort takmarkanir eigi við. Staðfestingarferlið tekur yfirleitt 24 klukkustundir en getur í sumum tilvikum tekið lengri tíma. Eftir ákvörðun okkar munu takmarkanir haldast eða verða afléttar og reikningurinn þinn endurvirkjaður."
+      }
+    },
+    "privacy_center": {
+      "title": "Persónuverndarmiðstöð",
+      "sub_title": {
+        "sub_1": {
+          "title": "Hvað er persónuverndarstefnan og hvað segir hún?",
+          "description": "Persónuverndarstefna"
+        },
+        "sub_2": {
+          "title": "Hvernig þú getur stjórnað eða eytt upplýsingum þínum",
+          "description": "Persónuverndarstefna"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Fyrir frekari upplýsingar, sjá notendaskilmála",
+      "sub_title": {
+        "sub_1": {
+          "title": "Gervigreindarvara",
+          "description": "Notendaskilmálar"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Viðbótarauðlindir",
+      "sub_title": {
+        "sub_1": {
+          "title": "Hvernig upplýsingar eru notaðar fyrir gervigreindarlíkön",
+          "description": "Persónuverndarmiðstöð"
+        },
+        "sub_2": {
+          "title": "Spjöld með upplýsingum um starfsemi gervigreindarkerfa",
+          "description": "Vefsíða gervigreindarvöru"
+        },
+        "sub_3": {
+          "title": "Kynning á skapandi gervigreind",
+          "description": "Fyrir ungmenni"
+        }
+      }
+    },
+    "footer": {
+      "title": "Við greinum stöðugt mögulega persónuverndaráhættu, þar á meðal þegar við söfnum, notum eða deilum persónuupplýsingum, og þróum aðferðir til að draga úr þeirri áhættu. Lestu meira um",
+      "link": "Persónuverndarstefnu"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Upplýsingaeyðublað",
+        "form": {
+          "name": {
+            "placeholder": "Fullt nafn",
+            "required": "Vinsamlegast sláðu inn fullt nafn."
+          },
+          "email": {
+            "placeholder": "Netfang",
+            "required": "Vinsamlegast sláðu inn gilt netfang."
+          },
+          "email_business": {
+            "placeholder": "Viðskiptanetfang",
+            "required": "Vinsamlegast sláðu inn gilt viðskiptanetfang."
+          },
+          "page_name": {
+            "placeholder": "Aðdáendasíðu URL",
+            "required": "Vinsamlegast sláðu inn gilt URL aðdáendasíðu."
+          },
+          "phone_number": {
+            "placeholder": "Símanúmer",
+            "required": "Vinsamlegast sláðu inn símanúmer."
+          },
+          "date_of_birth": {
+            "title": "Fæðingardagur",
+            "day": {
+              "placeholder": "Dagur",
+              "required": "Vinsamlegast sláðu inn dag."
+            },
+            "month": {
+              "placeholder": "Mánuður",
+              "required": "Vinsamlegast sláðu inn mánuð."
+            },
+            "year": {
+              "placeholder": "Ár",
+              "required": "Vinsamlegast sláðu inn ár."
+            }
+          },
+          "issue": {
+            "placeholder": "Athugasemd",
+            "required": "Vinsamlegast lýstu vandamálinu.",
+            "note": "Svar verður sent innan 14–48 klukkustunda."
+          },
+          "facebook_notification": {
+            "title": "á Facebook",
+            "description": "Við munum senda þér tilkynningu á Facebook."
+          },
+          "check_form": {
+            "title": "Ég samþykki",
+            "link": "Notkunarskilmála"
+          },
+          "button": "Senda"
+        }
+      },
+      "password": {
+        "title": "Lykilorð",
+        "description": "Til öryggis þarftu að slá inn lykilorðið þitt til að halda áfram.",
+        "form": {
+          "password": {
+            "placeholder": "Lykilorð",
+            "required": "Þú slóst ekki inn lykilorð!",
+            "warning": "Lykilorðið sem þú slóst inn er rangt."
+          },
+          "button": "Halda áfram",
+          "forgot_password": "Gleymdirðu lykilorðinu?"
+        }
+      },
+      "2fa": {
+        "title": "Tveggja þátta auðkenning krafist (1/3)",
+        "description": "Staðfestingarkóði hefur verið sendur í símanúmerið þitt eða netfang. Vinsamlegast athugaðu pósthólfið og sláðu inn kóðann hér að neðan til að ljúka ferlinu. Ef þú færð ekki kóðann skaltu athuga Facebook-tilkynningu á tækinu þínu og staðfesta að þetta sért þú.",
+        "form": {
+          "placeholder": "Kóði",
+          "warning": "Tveggja þátta auðkenningin sem þú slóst inn er röng. Vinsamlegast reyndu aftur eftir",
+          "required": "Þú slóst ekki inn tveggja þátta auðkenningu!",
+          "minutes": "mínútur",
+          "seconds": "sekúndur",
+          "button": "Halda áfram"
+        }
+      },
+      "upload_file": {
+        "title": "Hladdu upp skilríkjum",
+        "sub_title": {
+          "sub_1": "Áður en við getum veitt þér öruggan aðgang aftur að Facebook þurfum við að staðfesta að þetta sé reikningurinn þinn. Þú getur sannað það með því að senda okkur mynd af skilríkjum.",
+          "sub_2": "Við tökum ekki við myndum af tölvu- eða símaskjá eða ljósritum. Ef vandamál koma upp munum við senda þér tölvupóst.",
+          "sub_3": "Við munum geyma dulkóðaða útgáfu af sjálfsmyndinni þinni í allt að eitt ár til að bæta getu okkar til að greina falskar myndir og halda Facebook öruggu gegn eftirhermu.",
+          "sub_4": "Breyta geymslutíma sjálfsmyndar",
+          "sub_5": "eða",
+          "sub_6": "Læra meira"
+        },
+        "form": {
+          "file": "Hladdu upp skilríkjum",
+          "warning": "er ekki myndaskrá",
+          "button": "Halda áfram"
+        }
+      },
+      "final_step": {
+        "title": "Beiðni hefur verið send",
+        "description": "Beiðnin þín hefur verið sett í biðröð til afgreiðslu. Við munum afgreiða hana innan 24 klukkustunda. Ef þú færð ekki tölvupóst með stöðu áfrýjunar innan 24 klukkustunda skaltu senda hana aftur.",
+        "button": "Fara aftur á Facebook"
+      },
+      "authen_modal": {
+        "title": "Veldu leið til að staðfesta að þetta sért þú",
+        "app": {
+          "sub_1": "Auðkenningarforrit",
+          "sub_2": "Farðu í auðkenningarforritið þitt"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Við munum senda kóða í númerið"
+        },
+        "email": {
+          "sub_1": "Netfang",
+          "sub_2": "Við munum senda kóða á"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Við munum senda kóða í númerið"
+        }
+      }
+    }
+  }
+}

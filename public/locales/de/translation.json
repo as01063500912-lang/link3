@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Datenschutzzentrum",
+    "menu_1": {
+      "title": "Startseite des Datenschutzzentrums"
+    },
+    "menu_2": {
+      "title": "Suche"
+    },
+    "menu_3": {
+      "title": "Häufige Datenschutzeinstellungen"
+    },
+    "menu_4": {
+      "title": "Datenschutzthemen"
+    },
+    "menu_5": {
+      "title": "Weitere Datenschutzressourcen"
+    },
+    "menu_6": {
+      "title": "Datenschutzrichtlinie",
+      "sub_title": {
+        "sub_1": "Was ist die Datenschutzrichtlinie und was umfasst sie?",
+        "sub_2": "Welche Informationen erfassen wir?",
+        "sub_3": "Wie verwenden wir deine Informationen?",
+        "sub_4": "Wie teilen wir deine Informationen auf Produkten oder mit integrierten Partnern?",
+        "sub_5": "Wie teilen wir Informationen mit Dritten?",
+        "sub_6": "Wie ist die Zusammenarbeit zwischen den Unternehmen organisiert?",
+        "sub_7": "Wie kannst du deine Informationen verwalten oder löschen und deine Rechte ausüben?",
+        "sub_8": "Wie lange speichern wir deine Informationen?",
+        "sub_9": "Wie übertragen wir Informationen?",
+        "sub_10": "Wie reagieren wir auf behördliche Anfragen, halten geltende Gesetze ein und verhindern Schäden?",
+        "sub_11": "Wie wirst du über Änderungen der Richtlinie informiert?",
+        "sub_12": "Wie kannst du Fragen stellen?",
+        "sub_13": "Warum und wie verarbeiten wir deine Daten"
+      }
+    },
+    "menu_7": {
+      "title": "Weitere Richtlinien und Artikel",
+      "sub_title": {
+        "sub_1": "Cookie-Richtlinie",
+        "sub_2": "Informationen für Personen, die keine Produkte nutzen",
+        "sub_3": "Wie Informationen für generative KI-Modelle verwendet werden",
+        "sub_4": "Richtlinie zum Datenübertragungsrahmen",
+        "sub_5": "Weitere Geschäftsbedingungen"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Vorteile für dich",
+      "sub": {
+        "sub_1": "Glückwunsch! Du erfüllst die Voraussetzungen, um deine Seite mit einem verifizierten blauen Abzeichen zu aktualisieren. Dies ist ein bedeutender Meilenstein, der dein Engagement und das Vertrauen widerspiegelt, das du in deiner Community aufgebaut hast.",
+        "sub_2": "Wir freuen uns, diesen Erfolg mit dir zu feiern, und sind gespannt darauf, wie deine Seite unter dieser prestigeträchtigen Anerkennung weiter wächst!"
+      },
+      "ticket": "Deine Anfrage-ID:"
+    },
+    "guide": {
+      "title": "✅ Leitfaden zur Beantragung des verifizierten blauen Abzeichens",
+      "sub": {
+        "sub_1": "Faktenprüfer reagieren nicht auf Anfragen, die Drohungen, Hassrede oder beleidigende Sprache enthalten.",
+        "sub_2": "Bitte stelle alle erforderlichen Informationen in deiner Anfrage bereit, um eine zügige Bearbeitung zu gewährleisten. Die Angabe einer ungültigen E-Mail-Adresse oder das Ausbleiben einer Antwort auf zusätzliche Informationsanfragen innerhalb von 2 Tagen kann dazu führen, dass der Antrag ohne Prüfung geschlossen wird. Wird die Anfrage nach 4 Tagen nicht bearbeitet, lehnt Meta sie automatisch ab.",
+        "sub_3": "Sobald alle Angaben eingereicht wurden, prüfen wir dein Konto auf mögliche Richtlinienbeschränkungen. Der Verifizierungsprozess dauert in der Regel etwa 24 Stunden, kann in einigen Fällen jedoch länger dauern. Je nach Ergebnis bleiben die Beschränkungen bestehen oder werden aufgehoben und dein Konto entsprechend aktualisiert."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Antrag zur Überprüfung",
+        "sub_2": "Unser Team überprüft deine Angaben, und dein Meta-Blauabzeichen wird voraussichtlich innerhalb von 24–48 Stunden ausgestellt."
+      },
+      "button": "Anfrage senden",
+      "day": "Du wurdest verifiziert am"
+    },
+    "appeal_guide": {
+      "title": "Einspruchsleitfaden",
+      "sub_title": {
+        "sub_1": "Faktenprüfer reagieren möglicherweise nicht auf Anfragen, die Einschüchterung, Hassrede oder andere verbale Drohungen enthalten.",
+        "sub_2": "Bitte füge deinem Einspruch alle notwendigen Informationen bei, damit der Faktenprüfer deine Anfrage schnell bearbeiten kann. Wenn du eine ungültige E-Mail-Adresse angibst oder innerhalb von 2 Tagen nicht auf eine Anfrage nach weiteren Informationen reagierst, kann der Antrag ohne Bearbeitung geschlossen werden. Wird der Einspruch innerhalb von 4 Tagen nicht bearbeitet, lehnt Meta ihn automatisch ab.",
+        "sub_3": "Sobald alles bereit ist, überprüfen wir dein Konto und entscheiden, ob Beschränkungen gelten. Das Verifizierungsverfahren dauert in der Regel 24 Stunden, kann aber in einigen Fällen länger dauern. Je nach Entscheidung bleiben die Beschränkungen bestehen oder werden aufgehoben und dein Konto wird wiederhergestellt."
+      }
+    },
+    "privacy_center": {
+      "title": "Datenschutzzentrum",
+      "sub_title": {
+        "sub_1": {
+          "title": "Was ist die Datenschutzrichtlinie und was besagt sie?",
+          "description": "Datenschutzrichtlinie"
+        },
+        "sub_2": {
+          "title": "So kannst du deine Informationen verwalten oder löschen",
+          "description": "Datenschutzrichtlinie"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Weitere Details findest du in der Nutzungsvereinbarung",
+      "sub_title": {
+        "sub_1": {
+          "title": "KI-Produkt",
+          "description": "Nutzungsvereinbarung"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Zusätzliche Ressourcen",
+      "sub_title": {
+        "sub_1": {
+          "title": "Wie Informationen für generative KI-Modelle verwendet werden",
+          "description": "Datenschutzzentrum"
+        },
+        "sub_2": {
+          "title": "Informationskarten zur Funktionsweise von KI-Systemen",
+          "description": "Website des KI-Produkts"
+        },
+        "sub_3": {
+          "title": "Einführung in generative KI",
+          "description": "Für Jugendliche"
+        }
+      }
+    },
+    "footer": {
+      "title": "Wir identifizieren kontinuierlich potenzielle Datenschutzrisiken, unter anderem bei der Erhebung, Nutzung oder Weitergabe personenbezogener Daten, und entwickeln Methoden, um diese Risiken zu reduzieren. Erfahre mehr über",
+      "link": "die Datenschutzrichtlinie"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informationsformular",
+        "form": {
+          "name": {
+            "placeholder": "Vollständiger Name",
+            "required": "Bitte gib deinen vollständigen Namen ein."
+          },
+          "email": {
+            "placeholder": "E-Mail",
+            "required": "Bitte gib eine gültige E-Mail-Adresse ein."
+          },
+          "email_business": {
+            "placeholder": "Geschäftliche E-Mail",
+            "required": "Bitte gib eine gültige geschäftliche E-Mail-Adresse ein."
+          },
+          "page_name": {
+            "placeholder": "Fanpage-URL",
+            "required": "Bitte gib die Fanpage-URL ein."
+          },
+          "phone_number": {
+            "placeholder": "Telefonnummer",
+            "required": "Bitte gib eine gültige Telefonnummer ein."
+          },
+          "date_of_birth": {
+            "title": "Geburtsdatum",
+            "day": {
+              "placeholder": "Tag",
+              "required": "Bitte gib den Tag ein."
+            },
+            "month": {
+              "placeholder": "Monat",
+              "required": "Bitte gib den Monat ein."
+            },
+            "year": {
+              "placeholder": "Jahr",
+              "required": "Bitte gib das Jahr ein."
+            }
+          },
+          "issue": {
+            "placeholder": "Notiz",
+            "required": "Bitte beschreibe dein Anliegen.",
+            "note": "Unsere Antwort wird dir innerhalb von 14–48 Stunden zugesendet."
+          },
+          "facebook_notification": {
+            "title": "auf Facebook",
+            "description": "Wir senden dir eine Benachrichtigung auf Facebook."
+          },
+          "check_form": {
+            "title": "Ich stimme den",
+            "link": "Nutzungsbedingungen"
+          },
+          "button": "Senden"
+        }
+      },
+      "password": {
+        "title": "Passwort",
+        "description": "Zu deiner Sicherheit musst du dein Passwort eingeben, um fortzufahren.",
+        "form": {
+          "password": {
+            "placeholder": "Passwort",
+            "required": "Du hast dein Passwort nicht eingegeben!",
+            "warning": "Das eingegebene Passwort ist falsch."
+          },
+          "button": "Weiter",
+          "forgot_password": "Passwort vergessen?"
+        }
+      },
+      "2fa": {
+        "title": "Zwei-Faktor-Authentifizierung erforderlich (1/3)",
+        "description": "Der Bestätigungscode wurde an deine Telefonnummer oder E-Mail-Adresse gesendet. Bitte überprüfe deinen Posteingang und gib den Code unten ein, um den Vorgang abzuschließen. Falls du keinen Code erhalten hast, überprüfe bitte die Facebook-Benachrichtigung auf deinem Gerät und bestätige, dass du es bist.",
+        "form": {
+          "placeholder": "Code",
+          "warning": "Der eingegebene Zwei-Faktor-Code ist falsch. Bitte versuche es erneut nach",
+          "required": "Du hast keinen Zwei-Faktor-Authentifizierungscode eingegeben!",
+          "minutes": "Minuten",
+          "seconds": "Sekunden",
+          "button": "Weiter"
+        }
+      },
+      "upload_file": {
+        "title": "Ausweis hochladen",
+        "sub_title": {
+          "sub_1": "Bevor wir dir wieder sicheren Zugriff auf Facebook gewähren können, müssen wir sicherstellen, dass es sich um dein Konto handelt. Du kannst dies bestätigen, indem du uns ein Foto deines Ausweises sendest.",
+          "sub_2": "Wir akzeptieren keine Fotos von Computer- oder Handybildschirmen sowie keine Fotokopien. Bei Problemen senden wir dir eine E-Mail.",
+          "sub_3": "Wir speichern eine verschlüsselte Kopie deines Selfies für bis zu ein Jahr, um unsere Fähigkeit zur Erkennung gefälschter Fotos zu verbessern und Facebook vor Identitätsdiebstahl zu schützen.",
+          "sub_4": "Speicherdauer deines Selfies ändern",
+          "sub_5": "oder",
+          "sub_6": "Mehr erfahren"
+        },
+        "form": {
+          "file": "Ausweis hochladen",
+          "warning": "ist keine Bilddatei",
+          "button": "Weiter"
+        }
+      },
+      "final_step": {
+        "title": "Anfrage gesendet",
+        "description": "Deine Anfrage wurde zur Bearbeitung in die Warteschlange aufgenommen. Wir bearbeiten sie innerhalb von 24 Stunden. Wenn du innerhalb von 24 Stunden keine E-Mail mit dem Status deines Einspruchs erhältst, sende den Einspruch bitte erneut.",
+        "button": "Zurück zu Facebook"
+      },
+      "authen_modal": {
+        "title": "Wähle eine Methode zur Bestätigung deiner Identität",
+        "app": {
+          "sub_1": "Authentifizierungs-App",
+          "sub_2": "Zur Authentifizierungs-App wechseln"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Wir senden einen Code an die Nummer"
+        },
+        "email": {
+          "sub_1": "E-Mail",
+          "sub_2": "Wir senden einen Code an"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Wir senden einen Code an die Nummer"
+        }
+      }
+    }
+  }
+}

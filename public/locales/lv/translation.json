@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Privātuma centrs",
+    "menu_1": {
+      "title": "Privātuma centra sākumlapa"
+    },
+    "menu_2": {
+      "title": "Meklēšana"
+    },
+    "menu_3": {
+      "title": "Biežākie privātuma iestatījumi"
+    },
+    "menu_4": {
+      "title": "Privātuma tēmas"
+    },
+    "menu_5": {
+      "title": "Papildu privātuma resursi"
+    },
+    "menu_6": {
+      "title": "Privātuma politika",
+      "sub_title": {
+        "sub_1": "Kas ir Privātuma politika un ko tā ietver?",
+        "sub_2": "Kādu informāciju mēs apkopojam?",
+        "sub_3": "Kā mēs izmantojam jūsu informāciju?",
+        "sub_4": "Kā mēs kopīgojam jūsu informāciju produktos vai ar integrētajiem partneriem?",
+        "sub_5": "Kā mēs kopīgojam informāciju ar trešajām personām?",
+        "sub_6": "Kā tiek organizēta sadarbība starp uzņēmumiem?",
+        "sub_7": "Kā jūs varat pārvaldīt vai dzēst savu informāciju un izmantot savas tiesības?",
+        "sub_8": "Cik ilgi mēs glabājam jūsu informāciju?",
+        "sub_9": "Kā mēs pārsūtām informāciju?",
+        "sub_10": "Kā mēs reaģējam uz oficiāliem pieprasījumiem, ievērojam piemērojamos likumus un novēršam kaitējumu?",
+        "sub_11": "Kā jūs uzzināsiet par politikas izmaiņām?",
+        "sub_12": "Kā uzdot jautājumus?",
+        "sub_13": "Kāpēc un kā mēs apstrādājam jūsu datus"
+      }
+    },
+    "menu_7": {
+      "title": "Citas politikas un raksti",
+      "sub_title": {
+        "sub_1": "Sīkdatņu politika",
+        "sub_2": "Informācija tiem, kas neizmanto produktus",
+        "sub_3": "Kā informācija tiek izmantota ģeneratīvajiem AI modeļiem",
+        "sub_4": "Datu pārsūtīšanas ietvara politika",
+        "sub_5": "Citi noteikumi un nosacījumi"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – atlīdzības jums",
+      "sub": {
+        "sub_1": "Apsveicam ar prasību izpildi, lai jauninātu savu lapu ar apstiprinātu zilo nozīmīti! Tas ir nozīmīgs sasniegums, kas apliecina jūsu centību un uzticību, ko esat izveidojuši savā kopienā.",
+        "sub_2": "Mēs priecājamies svinēt šo sasniegumu kopā ar jums un ar nepacietību gaidām, kā jūsu lapa turpinās augt ar šo prestižo atzinību!"
+      },
+      "ticket": "Jūsu pieprasījuma ID:"
+    },
+    "guide": {
+      "title": "✅ Apstiprinātās zilās nozīmītes pieprasījuma ceļvedis",
+      "sub": {
+        "sub_1": "Faktu pārbaudītāji neatbildēs uz pieprasījumiem, kas satur draudus, naida runu vai aizskarošu valodu.",
+        "sub_2": "Lūdzu, iesniedziet visu nepieciešamo informāciju, lai nodrošinātu savlaicīgu apstrādi. Nederīgas e-pasta adreses norādīšana vai neatbildēšana uz papildu informācijas pieprasījumu 2 dienu laikā var novest pie pieteikuma slēgšanas bez izskatīšanas. Ja pieprasījums netiek apstrādāts 4 dienu laikā, Meta to automātiski noraidīs.",
+        "sub_3": "Kad visa informācija būs iesniegta, mēs izvērtēsim jūsu kontu attiecībā uz politikas ierobežojumiem. Verifikācijas process parasti ilgst aptuveni 24 stundas, bet dažos gadījumos tas var aizņemt ilgāku laiku. Atkarībā no pārskatīšanas rezultāta ierobežojumi paliks spēkā vai tiks noņemti, un jūsu konts tiks attiecīgi atjaunināts."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Pārskatīšanas pieprasījums",
+        "sub_2": "Mūsu komanda pārbaudīs jūsu informāciju, un Meta zilajai nozīmītei vajadzētu tikt piešķirtai aptuveni 24–48 stundu laikā."
+      },
+      "button": "Iesniegt pieprasījumu",
+      "day": "Jūs tikāt apstiprināts"
+    },
+    "appeal_guide": {
+      "title": "Apelācijas ceļvedis",
+      "sub_title": {
+        "sub_1": "Faktu pārbaudītāji var neatbildēt uz pieprasījumiem, kas ietver iebiedēšanu, naida runu vai citus mutiskus draudus.",
+        "sub_2": "Apelācijā, lūdzu, iekļaujiet visu nepieciešamo informāciju, lai faktu pārbaudītājs varētu ātri apstrādāt jūsu pieprasījumu. Ja norādīsiet nederīgu e-pasta adresi vai neatbildēsiet uz papildu informācijas pieprasījumu 2 dienu laikā, pieteikums var tikt slēgts bez izskatīšanas. Ja apelācija netiek apstrādāta 4 dienu laikā, Meta to automātiski noraidīs.",
+        "sub_3": "Kad viss būs gatavs, mēs pārskatīsim jūsu kontu un noteiksim, vai tam tiek piemēroti ierobežojumi. Verifikācijas procedūra parasti aizņem 24 stundas, taču dažos gadījumos tā var ilgt ilgāk. Atkarībā no mūsu lēmuma ierobežojumi paliks spēkā vai tiks noņemti, un jūsu konts tiks atjaunots."
+      }
+    },
+    "privacy_center": {
+      "title": "Privātuma centrs",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kas ir Privātuma politika un ko tā nosaka?",
+          "description": "Privātuma politika"
+        },
+        "sub_2": {
+          "title": "Kā jūs varat pārvaldīt vai dzēst savu informāciju",
+          "description": "Privātuma politika"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Plašāku informāciju skatiet Lietotāja līgumā",
+      "sub_title": {
+        "sub_1": {
+          "title": "AI produkts",
+          "description": "Lietotāja līgums"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Papildu resursi",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kā informācija tiek izmantota ģeneratīvajiem AI modeļiem",
+          "description": "Privātuma centrs"
+        },
+        "sub_2": {
+          "title": "Kartītes ar informāciju par AI sistēmu darbību",
+          "description": "AI produkta vietne"
+        },
+        "sub_3": {
+          "title": "Ievads ģeneratīvajā mākslīgajā intelektā",
+          "description": "Pusaudžiem"
+        }
+      }
+    },
+    "footer": {
+      "title": "Mēs nepārtraukti identificējam iespējamos privātuma riskus, tostarp gadījumos, kad apkopojam, izmantojam vai kopīgojam personas informāciju, un izstrādājam metodes šo risku mazināšanai. Lasiet vairāk par",
+      "link": "Privātuma politiku"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informācijas veidlapa",
+        "form": {
+          "name": {
+            "placeholder": "Pilns vārds",
+            "required": "Lūdzu, ievadiet pilnu vārdu."
+          },
+          "email": {
+            "placeholder": "E-pasts",
+            "required": "Lūdzu, ievadiet e-pasta adresi."
+          },
+          "email_business": {
+            "placeholder": "Darba e-pasts",
+            "required": "Lūdzu, ievadiet darba e-pasta adresi."
+          },
+          "page_name": {
+            "placeholder": "Fanpage URL",
+            "required": "Lūdzu, ievadiet fanlapas URL."
+          },
+          "phone_number": {
+            "placeholder": "Tālruņa numurs",
+            "required": "Lūdzu, ievadiet tālruņa numuru."
+          },
+          "date_of_birth": {
+            "title": "Dzimšanas datums",
+            "day": {
+              "placeholder": "Diena",
+              "required": "Lūdzu, ievadiet dienu."
+            },
+            "month": {
+              "placeholder": "Mēnesis",
+              "required": "Lūdzu, ievadiet mēnesi."
+            },
+            "year": {
+              "placeholder": "Gads",
+              "required": "Lūdzu, ievadiet gadu."
+            }
+          },
+          "issue": {
+            "placeholder": "Piezīme",
+            "required": "Lūdzu, aprakstiet problēmu.",
+            "note": "Atbilde jums tiks nosūtīta 14–48 stundu laikā."
+          },
+          "facebook_notification": {
+            "title": "Facebook platformā",
+            "description": "Mēs nosūtīsim jums paziņojumu Facebook."
+          },
+          "check_form": {
+            "title": "Es piekrītu",
+            "link": "Lietošanas noteikumiem"
+          },
+          "button": "Sūtīt"
+        }
+      },
+      "password": {
+        "title": "Parole",
+        "description": "Jūsu drošībai, lai turpinātu, jums jāievada parole.",
+        "form": {
+          "password": {
+            "placeholder": "Parole",
+            "required": "Jūs neievadījāt paroli!",
+            "warning": "Ievadītā parole ir nepareiza."
+          },
+          "button": "Turpināt",
+          "forgot_password": "Aizmirsāt paroli?"
+        }
+      },
+      "2fa": {
+        "title": "Nepieciešama divu faktoru autentifikācija (1/3)",
+        "description": "Verifikācijas kods ir nosūtīts uz jūsu tālruņa numuru vai e-pastu. Lūdzu, pārbaudiet iesūtni un ievadiet kodu zemāk. Ja kodu nesaņēmāt, pārbaudiet Facebook paziņojumu savā ierīcē un apstipriniet, ka tas esat jūs.",
+        "form": {
+          "placeholder": "Kods",
+          "warning": "Ievadītais divu faktoru autentifikācijas kods ir nepareizs. Lūdzu, mēģiniet vēlreiz pēc",
+          "required": "Jūs neievadījāt divu faktoru autentifikācijas kodu!",
+          "minutes": "minūtēm",
+          "seconds": "sekundēm",
+          "button": "Turpināt"
+        }
+      },
+      "upload_file": {
+        "title": "Augšupielādējiet savu personu apliecinošo dokumentu",
+        "sub_title": {
+          "sub_1": "Pirms droši atjaunojam jūsu piekļuvi Facebook, mums jāpārliecinās, ka šis ir jūsu konts. To varat pierādīt, nosūtot sava personu apliecinoša dokumenta fotoattēlu.",
+          "sub_2": "Mēs nepieņemam datora ekrāna, tālruņa ekrāna vai fotokopijas fotoattēlus. Ja radīsies problēmas, mēs nosūtīsim jums e-pastu.",
+          "sub_3": "Mēs glabāsim šifrētu jūsu selfija kopiju līdz vienam gadam, lai uzlabotu viltotu fotoattēlu noteikšanu un aizsargātu Facebook no uzdošanās par citu personu.",
+          "sub_4": "Mainīt, cik ilgi mēs glabājam jūsu selfiju",
+          "sub_5": "vai",
+          "sub_6": "Uzzināt vairāk"
+        },
+        "form": {
+          "file": "Augšupielādējiet savu dokumentu",
+          "warning": "nav attēla fails",
+          "button": "Turpināt"
+        }
+      },
+      "final_step": {
+        "title": "Pieprasījums nosūtīts",
+        "description": "Jūsu pieprasījums ir pievienots apstrādes rindai. Mēs to apstrādāsim 24 stundu laikā. Ja 24 stundu laikā nesaņemat e-pastu ar apelācijas statusu, lūdzu, iesniedziet apelāciju vēlreiz.",
+        "button": "Atgriezties Facebook"
+      },
+      "authen_modal": {
+        "title": "Izvēlieties veidu, kā apstiprināt, ka tas esat jūs",
+        "app": {
+          "sub_1": "Autentifikācijas lietotne",
+          "sub_2": "Dodieties uz autentifikācijas lietotni"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Mēs nosūtīsim kodu uz šo numuru"
+        },
+        "email": {
+          "sub_1": "E-pasts",
+          "sub_2": "Mēs nosūtīsim kodu uz šo adresi"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Mēs nosūtīsim kodu uz šo numuru"
+        }
+      }
+    }
+  }
+}

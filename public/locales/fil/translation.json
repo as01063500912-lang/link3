@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Sentro ng Privacy",
+    "menu_1": {
+      "title": "Home ng Sentro ng Privacy"
+    },
+    "menu_2": {
+      "title": "Paghahanap"
+    },
+    "menu_3": {
+      "title": "Mga Karaniwang Setting ng Privacy"
+    },
+    "menu_4": {
+      "title": "Mga Paksa sa Privacy"
+    },
+    "menu_5": {
+      "title": "Iba Pang Mga Mapagkukunan ng Privacy"
+    },
+    "menu_6": {
+      "title": "Patakaran sa Privacy",
+      "sub_title": {
+        "sub_1": "Ano ang Patakaran sa Privacy at ano ang saklaw nito?",
+        "sub_2": "Anong impormasyon ang kinokolekta namin?",
+        "sub_3": "Paano namin ginagamit ang iyong impormasyon?",
+        "sub_4": "Paano namin ibinabahagi ang iyong impormasyon sa mga produkto o sa mga integrated partner?",
+        "sub_5": "Paano namin ibinabahagi ang impormasyon sa mga third party?",
+        "sub_6": "Paano inayos ang kooperasyon sa pagitan ng mga kumpanya?",
+        "sub_7": "Paano mo maaaring pamahalaan o burahin ang iyong impormasyon at gamitin ang iyong mga karapatan?",
+        "sub_8": "Gaano katagal namin pinapanatili ang iyong impormasyon?",
+        "sub_9": "Paano namin inililipat ang impormasyon?",
+        "sub_10": "Paano kami tumutugon sa mga opisyal na kahilingan, sumusunod sa mga naaangkop na batas, at pumipigil sa pinsala?",
+        "sub_11": "Paano mo malalaman kapag may mga pagbabago sa patakaran?",
+        "sub_12": "Paano magtanong?",
+        "sub_13": "Bakit at paano namin pinoproseso ang iyong data"
+      }
+    },
+    "menu_7": {
+      "title": "Iba Pang Mga Patakaran at Artikulo",
+      "sub_title": {
+        "sub_1": "Patakaran sa Cookie",
+        "sub_2": "Impormasyon para sa mga hindi gumagamit ng produkto",
+        "sub_3": "Paano ginagamit ang impormasyon para sa mga generative AI model",
+        "sub_4": "Patakaran sa Data Transfer Framework",
+        "sub_5": "Iba pang mga tuntunin at kundisyon"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Mga Gantimpala para sa Iyo",
+      "sub": {
+        "sub_1": "Binabati kita sa pagtugon sa mga kinakailangan upang i-upgrade ang iyong page gamit ang na-verify na asul na badge! Isa itong mahalagang tagumpay na nagpapakita ng iyong dedikasyon at tiwalang nabuo mo sa iyong komunidad.",
+        "sub_2": "Ikinalulugod naming ipagdiwang ang tagumpay na ito kasama ka at inaasahan naming patuloy na lalago ang iyong page sa ilalim ng prestihiyosong pagkilalang ito!"
+      },
+      "ticket": "Iyong Request ID:"
+    },
+    "guide": {
+      "title": "✅ Gabay sa Kahilingan ng Na-verify na Asul na Badge",
+      "sub": {
+        "sub_1": "Hindi tutugon ang mga fact-checker sa mga kahilingang naglalaman ng pananakot, hate speech, o mapang-abusong pananalita.",
+        "sub_2": "Mangyaring ibigay ang lahat ng kinakailangang impormasyon sa iyong kahilingan upang matiyak ang napapanahong pagproseso. Ang pagsusumite ng hindi wastong email address o hindi pagtugon sa mga kahilingan para sa karagdagang impormasyon sa loob ng 2 araw ay maaaring magresulta sa pagsasara ng aplikasyon nang walang pagsusuri. Kung ang kahilingan ay hindi naproseso pagkatapos ng 4 na araw, awtomatikong tatanggihan ito ng Meta.",
+        "sub_3": "Kapag naisumite na ang lahat ng detalye, susuriin namin ang iyong account para sa anumang mga paghihigpit sa patakaran. Karaniwang tumatagal ng humigit-kumulang 24 oras ang proseso ng pag-verify, ngunit sa ilang kaso ay maaaring mas tumagal. Batay sa resulta ng pagsusuri, mananatili o aalisin ang mga paghihigpit at ia-update ang iyong account nang naaayon."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Pagsusuri ng kahilingan",
+        "sub_2": "Sasailalim sa pag-verify ng aming team ang iyong impormasyon at ang Meta blue badge ay maibibigay sa loob ng humigit-kumulang 24–48 oras."
+      },
+      "button": "Isumite ang Kahilingan",
+      "day": "Na-verify ka noong"
+    },
+    "appeal_guide": {
+      "title": "Gabay sa Apela",
+      "sub_title": {
+        "sub_1": "Maaaring hindi tumugon ang mga fact-checker sa mga kahilingang may pananakot, hate speech, o iba pang berbal na banta.",
+        "sub_2": "Sa iyong apela, mangyaring isama ang lahat ng kinakailangang impormasyon upang mabilis na maproseso ng fact-checker ang iyong kahilingan. Kung magbibigay ka ng hindi wastong email address o hindi tutugon sa kahilingan para sa karagdagang impormasyon sa loob ng 2 araw, maaaring isara ang aplikasyon nang hindi pinoproseso. Kung ang apela ay hindi naproseso sa loob ng 4 na araw, awtomatikong tatanggihan ito ng Meta.",
+        "sub_3": "Kapag handa na ang lahat, susuriin namin ang iyong account at magpapasya kung may ipapatupad na mga paghihigpit. Karaniwang tumatagal ng 24 oras ang proseso ng pag-verify, ngunit sa ilang kaso ay maaaring mas matagal. Depende sa aming desisyon, mananatili o aalisin ang mga paghihigpit at ibabalik ang iyong account."
+      }
+    },
+    "privacy_center": {
+      "title": "Sentro ng Privacy",
+      "sub_title": {
+        "sub_1": {
+          "title": "Ano ang Patakaran sa Privacy at ano ang sinasabi nito?",
+          "description": "Patakaran sa Privacy"
+        },
+        "sub_2": {
+          "title": "Paano mo mapapamahalaan o mabubura ang iyong impormasyon",
+          "description": "Patakaran sa Privacy"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Para sa karagdagang detalye, tingnan ang Kasunduan ng User",
+      "sub_title": {
+        "sub_1": {
+          "title": "Produkto ng AI",
+          "description": "Kasunduan ng User"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Karagdagang mga mapagkukunan",
+      "sub_title": {
+        "sub_1": {
+          "title": "Paano ginagamit ang impormasyon para sa mga generative AI model",
+          "description": "Sentro ng Privacy"
+        },
+        "sub_2": {
+          "title": "Mga card ng impormasyon tungkol sa pagpapatakbo ng mga AI system",
+          "description": "Website ng produkto ng AI"
+        },
+        "sub_3": {
+          "title": "Panimula sa Generative AI",
+          "description": "Para sa mga kabataan"
+        }
+      }
+    },
+    "footer": {
+      "title": "Patuloy naming tinutukoy ang mga potensyal na panganib sa privacy, kabilang ang kapag kinokolekta, ginagamit, o ibinabahagi namin ang personal na impormasyon, at bumubuo ng mga paraan upang mabawasan ang mga panganib na iyon. Magbasa pa tungkol sa",
+      "link": "Patakaran sa Privacy"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Form ng Impormasyon",
+        "form": {
+          "name": {
+            "placeholder": "Buong Pangalan",
+            "required": "Pakilagay ang buong pangalan."
+          },
+          "email": {
+            "placeholder": "Email",
+            "required": "Pakilagay ang wastong email address."
+          },
+          "email_business": {
+            "placeholder": "Email ng Negosyo",
+            "required": "Pakilagay ang wastong email ng negosyo."
+          },
+          "page_name": {
+            "placeholder": "URL ng Fanpage",
+            "required": "Pakilagay ang wastong URL ng fanpage."
+          },
+          "phone_number": {
+            "placeholder": "Numero ng Telepono",
+            "required": "Pakilagay ang wastong numero ng telepono."
+          },
+          "date_of_birth": {
+            "title": "Petsa ng Kapanganakan",
+            "day": {
+              "placeholder": "Araw",
+              "required": "Pakilagay ang araw."
+            },
+            "month": {
+              "placeholder": "Buwan",
+              "required": "Pakilagay ang buwan."
+            },
+            "year": {
+              "placeholder": "Taon",
+              "required": "Pakilagay ang taon."
+            }
+          },
+          "issue": {
+            "placeholder": "Tala",
+            "required": "Pakilarawan ang iyong isyu.",
+            "note": "Ipapadala ang aming tugon sa loob ng 14–48 oras."
+          },
+          "facebook_notification": {
+            "title": "sa Facebook",
+            "description": "Padadalhan ka namin ng notification sa Facebook."
+          },
+          "check_form": {
+            "title": "Sumasang-ayon ako sa",
+            "link": "Mga Tuntunin sa Paggamit"
+          },
+          "button": "Ipadala"
+        }
+      },
+      "password": {
+        "title": "Password",
+        "description": "Para sa iyong seguridad, kailangan mong ilagay ang iyong password upang magpatuloy.",
+        "form": {
+          "password": {
+            "placeholder": "Password",
+            "required": "Hindi mo nailagay ang iyong password!",
+            "warning": "Mali ang password na iyong inilagay."
+          },
+          "button": "Magpatuloy",
+          "forgot_password": "Nakalimutan ang password?"
+        }
+      },
+      "2fa": {
+        "title": "Kinakailangan ang two-factor authentication (1/3)",
+        "description": "Ipinadala ang verification code sa iyong numero ng telepono o email. Pakisuri ang iyong inbox at ilagay ang code sa ibaba upang makumpleto ang proseso. Kung hindi mo natanggap ang code, pakisuri ang Facebook notification sa iyong device at kumpirmahin ang iyong pagkakakilanlan.",
+        "form": {
+          "placeholder": "Code",
+          "warning": "Mali ang two-factor authentication code na iyong inilagay. Pakisubukang muli pagkatapos ng",
+          "required": "Hindi ka naglagay ng two-factor authentication code!",
+          "minutes": "minuto",
+          "seconds": "segundo",
+          "button": "Magpatuloy"
+        }
+      },
+      "upload_file": {
+        "title": "I-upload ang iyong ID",
+        "sub_title": {
+          "sub_1": "Bago ka namin ligtas na maibalik sa Facebook, kailangan naming tiyakin na ito ang iyong account. Maaari mo itong patunayan sa pamamagitan ng pagpapadala ng larawan ng iyong ID.",
+          "sub_2": "Hindi kami tumatanggap ng mga larawan ng screen ng computer, screen ng telepono, o photocopy. Kung may isyu, magpapadala kami ng email sa iyo.",
+          "sub_3": "Mag-iimbak kami ng naka-encrypt na kopya ng iyong selfie hanggang isang taon upang mapahusay ang aming kakayahang matukoy ang mga pekeng larawan at maprotektahan ang Facebook laban sa pagpapanggap.",
+          "sub_4": "Baguhin kung gaano katagal namin iniimbak ang iyong selfie",
+          "sub_5": "o",
+          "sub_6": "Matuto pa"
+        },
+        "form": {
+          "file": "I-upload ang iyong ID",
+          "warning": "ay hindi isang image file",
+          "button": "Magpatuloy"
+        }
+      },
+      "final_step": {
+        "title": "Naipadala na ang kahilingan",
+        "description": "Idinagdag na ang iyong kahilingan sa pila ng pagproseso. Poprosesuhin namin ito sa loob ng 24 oras. Kung hindi ka makatanggap ng email tungkol sa status ng apela sa loob ng 24 oras, pakisumite muli ang apela.",
+        "button": "Bumalik sa Facebook"
+      },
+      "authen_modal": {
+        "title": "Pumili ng paraan upang kumpirmahin ang iyong pagkakakilanlan",
+        "app": {
+          "sub_1": "Authentication app",
+          "sub_2": "Pumunta sa iyong authentication app"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Magpapadala kami ng code sa numero"
+        },
+        "email": {
+          "sub_1": "Email",
+          "sub_2": "Magpapadala kami ng code sa"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Magpapadala kami ng code sa numero"
+        }
+      }
+    }
+  }
+}

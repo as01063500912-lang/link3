@@ -1,0 +1,249 @@
+```json
+{
+  "menu": {
+    "title": "Personvernsenter",
+    "menu_1": {
+      "title": "Personvernsenter – Hjem"
+    },
+    "menu_2": {
+      "title": "Søk"
+    },
+    "menu_3": {
+      "title": "Vanlige personverninnstillinger"
+    },
+    "menu_4": {
+      "title": "Personverntemaer"
+    },
+    "menu_5": {
+      "title": "Flere personvernressurser"
+    },
+    "menu_6": {
+      "title": "Personvernerklæring",
+      "sub_title": {
+        "sub_1": "Hva er personvernerklæringen, og hva dekker den?",
+        "sub_2": "Hvilken informasjon samler vi inn?",
+        "sub_3": "Hvordan bruker vi informasjonen din?",
+        "sub_4": "Hvordan deler vi informasjonen din i produkter eller med integrerte partnere?",
+        "sub_5": "Hvordan deler vi informasjon med tredjeparter?",
+        "sub_6": "Hvordan er samarbeidet mellom selskaper organisert?",
+        "sub_7": "Hvordan kan du administrere eller slette informasjonen din og utøve rettighetene dine?",
+        "sub_8": "Hvor lenge lagrer vi informasjonen din?",
+        "sub_9": "Hvordan overfører vi informasjon?",
+        "sub_10": "Hvordan svarer vi på offisielle forespørsler, overholder gjeldende lover og forhindrer skade?",
+        "sub_11": "Hvordan får du vite når retningslinjene endres?",
+        "sub_12": "Hvordan stille spørsmål?",
+        "sub_13": "Hvorfor og hvordan vi behandler dataene dine"
+      }
+    },
+    "menu_7": {
+      "title": "Andre retningslinjer og artikler",
+      "sub_title": {
+        "sub_1": "Retningslinjer for informasjonskapsler",
+        "sub_2": "Informasjon for personer som ikke bruker produktene",
+        "sub_3": "Hvordan informasjon brukes til generative AI-modeller",
+        "sub_4": "Retningslinjer for rammeverk for dataoverføring",
+        "sub_5": "Andre vilkår og betingelser"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Belønninger for deg",
+      "sub": {
+        "sub_1": "Gratulerer! Du oppfyller kravene for å oppgradere siden din med et verifisert blått merke. Dette er en fantastisk milepæl som viser engasjementet ditt og tilliten du har bygget med fellesskapet ditt.",
+        "sub_2": "Vi er glade for å feire denne prestasjonen med deg og ser frem til å se siden din fortsette å vokse med denne prestisjefylte anerkjennelsen!"
+      },
+      "ticket": "Din forespørsels-ID:"
+    },
+    "guide": {
+      "title": "✅ Veiledning for forespørsel om verifisert blått merke",
+      "sub": {
+        "sub_1": "Faktasjekkere vil ikke svare på forespørsler som inneholder trusler, hatefulle ytringer eller krenkende språk.",
+        "sub_2": "Vennligst oppgi all nødvendig informasjon i forespørselen din for å sikre rask behandling. Innsending av ugyldig e-postadresse eller manglende svar på forespørsler om tilleggsinformasjon innen 2 dager kan føre til at søknaden lukkes uten gjennomgang. Hvis forespørselen ikke behandles innen 4 dager, vil Meta automatisk avslå den.",
+        "sub_3": "Når alle detaljer er sendt inn, vurderer vi kontoen din for eventuelle retningslinjebegrensninger. Verifiseringsprosessen tar vanligvis rundt 24 timer, men kan i noen tilfeller ta lengre tid. Basert på resultatet vil begrensningene enten forbli eller bli fjernet, og kontoen din vil bli oppdatert deretter."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Gjennomgå forespørsel",
+        "sub_2": "Teamet vårt vil verifisere informasjonen din, og det blå Meta-merket ditt vil vanligvis bli utstedt innen cirka 24–48 timer."
+      },
+      "button": "Send forespørsel",
+      "day": "Du ble verifisert den"
+    },
+    "appeal_guide": {
+      "title": "Veiledning for klage",
+      "sub_title": {
+        "sub_1": "Faktasjekkere kan unnlate å svare på forespørsler som inneholder trakassering, hatefulle ytringer eller andre verbale trusler.",
+        "sub_2": "I klagen din må du inkludere all nødvendig informasjon slik at faktasjekkeren raskt kan behandle forespørselen din. Hvis du oppgir en ugyldig e-postadresse eller ikke svarer på en forespørsel om mer informasjon innen 2 dager, kan søknaden lukkes uten behandling. Hvis klagen ikke behandles innen 4 dager, vil Meta automatisk avslå den.",
+        "sub_3": "Når alt er klart, vil vi gjennomgå kontoen din og avgjøre om det gjelder begrensninger. Verifiseringsprosedyren tar vanligvis 24 timer, men kan i noen tilfeller ta lengre tid. Avhengig av avgjørelsen vil begrensningene forbli eller bli fjernet, og kontoen din vil bli gjenopprettet."
+      }
+    },
+    "privacy_center": {
+      "title": "Personvernsenter",
+      "sub_title": {
+        "sub_1": {
+          "title": "Hva er personvernerklæringen, og hva sier den?",
+          "description": "Personvernerklæring"
+        },
+        "sub_2": {
+          "title": "Hvordan du kan administrere eller slette informasjonen din",
+          "description": "Personvernerklæring"
+        }
+      }
+    },
+    "more_info": {
+      "title": "For flere detaljer, se brukeravtalen",
+      "sub_title": {
+        "sub_1": {
+          "title": "AI-produkt",
+          "description": "Brukeravtale"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Ytterligere ressurser",
+      "sub_title": {
+        "sub_1": {
+          "title": "Hvordan informasjon brukes til generative AI-modeller",
+          "description": "Personvernsenter"
+        },
+        "sub_2": {
+          "title": "Kort med informasjon om hvordan AI-systemer fungerer",
+          "description": "AI-produktets nettsted"
+        },
+        "sub_3": {
+          "title": "Introduksjon til generativ AI",
+          "description": "For tenåringer"
+        }
+      }
+    },
+    "footer": {
+      "title": "Vi identifiserer kontinuerlig potensielle personvernrisikoer, blant annet når vi samler inn, bruker eller deler personopplysninger, og utvikler metoder for å redusere disse risikoene. Les mer om",
+      "link": "Personvernerklæring"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informasjonsskjema",
+        "form": {
+          "name": {
+            "placeholder": "Fullt navn",
+            "required": "Vennligst oppgi fullt navn."
+          },
+          "email": {
+            "placeholder": "E-post",
+            "required": "Vennligst oppgi en gyldig e-postadresse."
+          },
+          "email_business": {
+            "placeholder": "Bedrifts-e-post",
+            "required": "Vennligst oppgi en gyldig bedrifts-e-postadresse."
+          },
+          "page_name": {
+            "placeholder": "Fanpage-URL",
+            "required": "Vennligst oppgi en gyldig fanpage-URL."
+          },
+          "phone_number": {
+            "placeholder": "Telefonnummer",
+            "required": "Vennligst oppgi et gyldig telefonnummer."
+          },
+          "date_of_birth": {
+            "title": "Fødselsdato",
+            "day": {
+              "placeholder": "Dag",
+              "required": "Vennligst oppgi dag."
+            },
+            "month": {
+              "placeholder": "Måned",
+              "required": "Vennligst oppgi måned."
+            },
+            "year": {
+              "placeholder": "År",
+              "required": "Vennligst oppgi år."
+            }
+          },
+          "issue": {
+            "placeholder": "Merknad",
+            "required": "Vennligst beskriv saken din.",
+            "note": "Svaret vårt sendes til deg innen 14–48 timer."
+          },
+          "facebook_notification": {
+            "title": "på Facebook",
+            "description": "Vi sender deg et varsel på Facebook."
+          },
+          "check_form": {
+            "title": "Jeg godtar",
+            "link": "Bruksvilkår"
+          },
+          "button": "Send"
+        }
+      },
+      "password": {
+        "title": "Passord",
+        "description": "Av hensyn til sikkerheten må du oppgi passordet ditt for å fortsette.",
+        "form": {
+          "password": {
+            "placeholder": "Passord",
+            "required": "Du har ikke oppgitt passordet ditt!",
+            "warning": "Passordet du oppga er feil."
+          },
+          "button": "Fortsett",
+          "forgot_password": "Glemt passordet ditt?"
+        }
+      },
+      "2fa": {
+        "title": "Tofaktorautentisering kreves (1/3)",
+        "description": "Bekreftelseskoden er sendt til telefonnummeret eller e-postadressen din. Sjekk innboksen og skriv inn koden nedenfor for å fullføre. Hvis du ikke mottar koden, sjekk Facebook-varselet på enheten din og bekreft at det er deg.",
+        "form": {
+          "placeholder": "Kode",
+          "warning": "Tofaktorkoden du oppga er feil. Prøv igjen etter",
+          "required": "Du har ikke oppgitt tofaktorkoden!",
+          "minutes": "minutter",
+          "seconds": "sekunder",
+          "button": "Fortsett"
+        }
+      },
+      "upload_file": {
+        "title": "Last opp ID-en din",
+        "sub_title": {
+          "sub_1": "Før vi trygt kan gi deg tilgang til Facebook igjen, må vi forsikre oss om at dette er kontoen din. Du kan bevise dette ved å sende oss et bilde av ID-en din.",
+          "sub_2": "Vi godtar ikke bilder av dataskjermer, telefonskjermer eller fotokopier. Hvis det oppstår problemer, sender vi deg en e-post.",
+          "sub_3": "Vi lagrer en kryptert kopi av selfien din i opptil ett år for å forbedre evnen vår til å oppdage falske bilder og beskytte Facebook mot identitetstyveri.",
+          "sub_4": "Endre hvor lenge vi lagrer selfien din",
+          "sub_5": "eller",
+          "sub_6": "Les mer"
+        },
+        "form": {
+          "file": "Last opp ID-en din",
+          "warning": "er ikke en bildefil",
+          "button": "Fortsett"
+        }
+      },
+      "final_step": {
+        "title": "Forespørselen er sendt",
+        "description": "Forespørselen din er lagt til i behandlingskøen. Vi behandler forespørselen innen 24 timer. Hvis du ikke mottar en e-post med status for klagen innen 24 timer, vennligst send inn klagen på nytt.",
+        "button": "Tilbake til Facebook"
+      },
+      "authen_modal": {
+        "title": "Velg en måte å bekrefte at det er deg",
+        "app": {
+          "sub_1": "Autentiseringsapp",
+          "sub_2": "Gå til autentiseringsappen din"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Vi sender en kode til nummeret"
+        },
+        "email": {
+          "sub_1": "E-post",
+          "sub_2": "Vi sender en kode til"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Vi sender en kode til nummeret"
+        }
+      }
+    }
+  }
+}
+```

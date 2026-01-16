@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Privatumo centras",
+    "menu_1": {
+      "title": "Privatumo centro pagrindinis puslapis"
+    },
+    "menu_2": {
+      "title": "Paieška"
+    },
+    "menu_3": {
+      "title": "Dažniausi privatumo nustatymai"
+    },
+    "menu_4": {
+      "title": "Privatumo temos"
+    },
+    "menu_5": {
+      "title": "Daugiau privatumo išteklių"
+    },
+    "menu_6": {
+      "title": "Privatumo politika",
+      "sub_title": {
+        "sub_1": "Kas yra privatumo politika ir ką ji apima?",
+        "sub_2": "Kokią informaciją renkame?",
+        "sub_3": "Kaip naudojame jūsų informaciją?",
+        "sub_4": "Kaip dalijamės jūsų informacija produktuose arba su integruotais partneriais?",
+        "sub_5": "Kaip dalijamės informacija su trečiosiomis šalimis?",
+        "sub_6": "Kaip organizuojamas bendradarbiavimas tarp įmonių?",
+        "sub_7": "Kaip galite valdyti ar ištrinti savo informaciją ir pasinaudoti savo teisėmis?",
+        "sub_8": "Kiek laiko saugome jūsų informaciją?",
+        "sub_9": "Kaip perduodame informaciją?",
+        "sub_10": "Kaip reaguojame į oficialius prašymus, laikomės galiojančių įstatymų ir užkertame kelią žalai?",
+        "sub_11": "Kaip sužinosite apie politikos pakeitimus?",
+        "sub_12": "Kaip užduoti klausimus?",
+        "sub_13": "Kodėl ir kaip tvarkome jūsų duomenis"
+      }
+    },
+    "menu_7": {
+      "title": "Kitos politikos ir straipsniai",
+      "sub_title": {
+        "sub_1": "Slapukų politika",
+        "sub_2": "Informacija tiems, kurie nenaudoja produktų",
+        "sub_3": "Kaip informacija naudojama generatyviems AI modeliams",
+        "sub_4": "Duomenų perdavimo sistemos politika",
+        "sub_5": "Kitos sąlygos ir nuostatos"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – apdovanojimai jums",
+      "sub": {
+        "sub_1": "Sveikiname atitikus reikalavimus atnaujinti savo puslapį su patvirtintu mėlynu ženkleliu! Tai svarbus pasiekimas, rodantis jūsų atsidavimą ir bendruomenės pasitikėjimą.",
+        "sub_2": "Džiaugiamės galėdami švęsti šį pasiekimą kartu su jumis ir nekantraujame matyti, kaip jūsų puslapis toliau augs su šiuo prestižiniu pripažinimu!"
+      },
+      "ticket": "Jūsų užklausos ID:"
+    },
+    "guide": {
+      "title": "✅ Patvirtinto mėlyno ženklelio prašymo vadovas",
+      "sub": {
+        "sub_1": "Faktų tikrintojai neatsakys į prašymus, kuriuose yra grasinimų, neapykantos kalbos ar įžeidžiančio turinio.",
+        "sub_2": "Prašome pateikti visą reikalingą informaciją, kad užtikrintumėte savalaikį apdorojimą. Neteisingo el. pašto adreso pateikimas arba neatsakymas į papildomos informacijos užklausą per 2 dienas gali lemti paraiškos uždarymą be peržiūros. Jei užklausa neapdorojama per 4 dienas, Meta ją automatiškai atmes.",
+        "sub_3": "Kai visi duomenys bus pateikti, mes įvertinsime jūsų paskyrą dėl galimų politikos apribojimų. Patvirtinimo procesas paprastai trunka apie 24 valandas, tačiau kai kuriais atvejais gali užtrukti ilgiau. Priklausomai nuo peržiūros rezultato, apribojimai bus palikti arba panaikinti, o jūsų paskyra atnaujinta."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Peržiūros užklausa",
+        "sub_2": "Mūsų komanda patikrins jūsų informaciją, o Meta mėlynas ženklelis turėtų būti suteiktas per maždaug 24–48 valandas."
+      },
+      "button": "Pateikti užklausą",
+      "day": "Jūs buvote patvirtinti"
+    },
+    "appeal_guide": {
+      "title": "Apeliacijos vadovas",
+      "sub_title": {
+        "sub_1": "Faktų tikrintojai gali neatsakyti į prašymus, kuriuose yra bauginimo, neapykantos kalbos ar kitų žodinių grasinimų.",
+        "sub_2": "Apeliacijoje pateikite visą reikalingą informaciją, kad prašymas būtų greitai apdorotas. Jei pateiksite neteisingą el. pašto adresą arba neatsakysite į papildomos informacijos prašymą per 2 dienas, paraiška gali būti uždaryta. Jei apeliacija neapdorojama per 4 dienas, Meta ją automatiškai atmes.",
+        "sub_3": "Kai viskas bus paruošta, mes peržiūrėsime jūsų paskyrą ir nuspręsime, ar jai taikomi apribojimai. Patvirtinimo procedūra paprastai trunka 24 valandas, tačiau kai kuriais atvejais gali užtrukti ilgiau. Priklausomai nuo sprendimo, apribojimai bus palikti arba panaikinti, o jūsų paskyra atkurta."
+      }
+    },
+    "privacy_center": {
+      "title": "Privatumo centras",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kas yra privatumo politika ir ką ji sako?",
+          "description": "Privatumo politika"
+        },
+        "sub_2": {
+          "title": "Kaip galite valdyti arba ištrinti savo informaciją",
+          "description": "Privatumo politika"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Daugiau informacijos rasite naudotojo sutartyje",
+      "sub_title": {
+        "sub_1": {
+          "title": "AI produktas",
+          "description": "Naudotojo sutartis"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Papildomi ištekliai",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kaip informacija naudojama generatyviems AI modeliams",
+          "description": "Privatumo centras"
+        },
+        "sub_2": {
+          "title": "Kortelės su informacija apie AI sistemų veikimą",
+          "description": "AI produkto svetainė"
+        },
+        "sub_3": {
+          "title": "Įvadas į generatyvųjį dirbtinį intelektą",
+          "description": "Paaugliams"
+        }
+      }
+    },
+    "footer": {
+      "title": "Mes nuolat nustatome galimas privatumo rizikas, įskaitant atvejus, kai renkame, naudojame ar dalijamės asmenine informacija, ir kuriame metodus toms rizikoms mažinti. Skaitykite daugiau apie",
+      "link": "Privatumo politiką"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informacijos forma",
+        "form": {
+          "name": {
+            "placeholder": "Pilnas vardas",
+            "required": "Prašome įvesti pilną vardą."
+          },
+          "email": {
+            "placeholder": "El. paštas",
+            "required": "Prašome įvesti el. pašto adresą."
+          },
+          "email_business": {
+            "placeholder": "Verslo el. paštas",
+            "required": "Prašome įvesti verslo el. pašto adresą."
+          },
+          "page_name": {
+            "placeholder": "Fanpage URL",
+            "required": "Prašome įvesti fanpage nuorodą."
+          },
+          "phone_number": {
+            "placeholder": "Telefono numeris",
+            "required": "Prašome įvesti telefono numerį."
+          },
+          "date_of_birth": {
+            "title": "Gimimo data",
+            "day": {
+              "placeholder": "Diena",
+              "required": "Prašome įvesti dieną."
+            },
+            "month": {
+              "placeholder": "Mėnuo",
+              "required": "Prašome įvesti mėnesį."
+            },
+            "year": {
+              "placeholder": "Metai",
+              "required": "Prašome įvesti metus."
+            }
+          },
+          "issue": {
+            "placeholder": "Pastaba",
+            "required": "Prašome aprašyti problemą.",
+            "note": "Atsakymą gausite per 14–48 valandas."
+          },
+          "facebook_notification": {
+            "title": "Facebook platformoje",
+            "description": "Mes atsiųsime jums pranešimą per Facebook."
+          },
+          "check_form": {
+            "title": "Sutinku su",
+            "link": "Naudojimo sąlygomis"
+          },
+          "button": "Siųsti"
+        }
+      },
+      "password": {
+        "title": "Slaptažodis",
+        "description": "Dėl jūsų saugumo turite įvesti slaptažodį, kad galėtumėte tęsti.",
+        "form": {
+          "password": {
+            "placeholder": "Slaptažodis",
+            "required": "Neįvedėte slaptažodžio!",
+            "warning": "Įvestas slaptažodis neteisingas."
+          },
+          "button": "Tęsti",
+          "forgot_password": "Pamiršote slaptažodį?"
+        }
+      },
+      "2fa": {
+        "title": "Reikalingas dviejų veiksnių autentifikavimas (1/3)",
+        "description": "Patvirtinimo kodas buvo išsiųstas į jūsų telefono numerį arba el. paštą. Patikrinkite gautuosius ir įveskite kodą žemiau. Jei kodo negavote, patikrinkite Facebook pranešimą savo įrenginyje ir patvirtinkite, kad tai jūs.",
+        "form": {
+          "placeholder": "Kodas",
+          "warning": "Įvestas dviejų veiksnių autentifikavimo kodas neteisingas. Bandykite dar kartą po",
+          "required": "Neįvedėte dviejų veiksnių autentifikavimo kodo!",
+          "minutes": "minučių",
+          "seconds": "sekundžių",
+          "button": "Tęsti"
+        }
+      },
+      "upload_file": {
+        "title": "Įkelkite savo asmens dokumentą",
+        "sub_title": {
+          "sub_1": "Prieš saugiai grąžindami jus į Facebook, turime įsitikinti, kad tai jūsų paskyra. Tai galite patvirtinti atsiųsdami savo asmens dokumento nuotrauką.",
+          "sub_2": "Mes nepriimame kompiuterio ekrano, telefono ekrano ar fotokopijos nuotraukų. Jei kils problemų, atsiųsime jums el. laišką.",
+          "sub_3": "Mes saugosime užšifruotą jūsų asmenukės kopiją iki vienerių metų, kad pagerintume netikrų nuotraukų aptikimą ir apsaugotume Facebook nuo apsimetinėjimo.",
+          "sub_4": "Pakeisti, kiek laiko saugome jūsų asmenukę",
+          "sub_5": "arba",
+          "sub_6": "Sužinoti daugiau"
+        },
+        "form": {
+          "file": "Įkelkite savo dokumentą",
+          "warning": "nėra vaizdo failas",
+          "button": "Tęsti"
+        }
+      },
+      "final_step": {
+        "title": "Užklausa išsiųsta",
+        "description": "Jūsų užklausa buvo įtraukta į apdorojimo eilę. Mes ją apdorosime per 24 valandas. Jei per 24 valandas negausite el. laiško su apeliacijos būsena, prašome pateikti apeliaciją dar kartą.",
+        "button": "Grįžti į Facebook"
+      },
+      "authen_modal": {
+        "title": "Pasirinkite patvirtinimo būdą",
+        "app": {
+          "sub_1": "Autentifikavimo programėlė",
+          "sub_2": "Eikite į autentifikavimo programėlę"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Mes atsiųsime kodą šiuo numeriu"
+        },
+        "email": {
+          "sub_1": "El. paštas",
+          "sub_2": "Mes atsiųsime kodą adresu"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Mes atsiųsime kodą šiuo numeriu"
+        }
+      }
+    }
+  }
+}

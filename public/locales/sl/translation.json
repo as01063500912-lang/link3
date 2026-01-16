@@ -1,0 +1,249 @@
+```json
+{
+  "menu": {
+    "title": "Center za zasebnost",
+    "menu_1": {
+      "title": "Domača stran Centra za zasebnost"
+    },
+    "menu_2": {
+      "title": "Iskanje"
+    },
+    "menu_3": {
+      "title": "Pogoste nastavitve zasebnosti"
+    },
+    "menu_4": {
+      "title": "Teme o zasebnosti"
+    },
+    "menu_5": {
+      "title": "Več virov o zasebnosti"
+    },
+    "menu_6": {
+      "title": "Pravilnik o zasebnosti",
+      "sub_title": {
+        "sub_1": "Kaj je Pravilnik o zasebnosti in kaj zajema?",
+        "sub_2": "Katere podatke zbiramo?",
+        "sub_3": "Kako uporabljamo vaše podatke?",
+        "sub_4": "Kako delimo vaše podatke v izdelkih ali z integriranimi partnerji?",
+        "sub_5": "Kako delimo podatke s tretjimi osebami?",
+        "sub_6": "Kako je organizirano sodelovanje med podjetji?",
+        "sub_7": "Kako lahko upravljate ali izbrišete svoje podatke in uveljavljate svoje pravice?",
+        "sub_8": "Kako dolgo hranimo vaše podatke?",
+        "sub_9": "Kako prenašamo podatke?",
+        "sub_10": "Kako se odzivamo na uradne zahteve, spoštujemo veljavne zakone in preprečujemo škodo?",
+        "sub_11": "Kako boste obveščeni o spremembah pravilnika?",
+        "sub_12": "Kako postaviti vprašanja?",
+        "sub_13": "Zakaj in kako obdelujemo vaše podatke"
+      }
+    },
+    "menu_7": {
+      "title": "Drugi pravilniki in članki",
+      "sub_title": {
+        "sub_1": "Pravilnik o piškotkih",
+        "sub_2": "Informacije za osebe, ki ne uporabljajo izdelkov",
+        "sub_3": "Kako se podatki uporabljajo za generativne modele umetne inteligence",
+        "sub_4": "Pravilnik o okviru za prenos podatkov",
+        "sub_5": "Drugi pogoji in določila"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Nagrade za vas",
+      "sub": {
+        "sub_1": "Čestitamo! Izpolnjujete pogoje za nadgradnjo svoje strani s preverjeno modro značko. To je pomemben mejnik, ki poudarja vašo predanost in zaupanje, ki ste ga zgradili s svojo skupnostjo.",
+        "sub_2": "Veseli nas, da lahko z vami praznujemo ta dosežek, in veselimo se, kako bo vaša stran še naprej rasla s tem prestižnim priznanjem!"
+      },
+      "ticket": "ID vaše zahteve:"
+    },
+    "guide": {
+      "title": "✅ Vodnik za zahtevo za preverjeno modro značko",
+      "sub": {
+        "sub_1": "Preverjevalci dejstev ne bodo odgovarjali na zahteve, ki vsebujejo grožnje, sovražni govor ali žaljiv jezik.",
+        "sub_2": "V zahtevi navedite vse zahtevane informacije, da zagotovite pravočasno obdelavo. Pošiljanje neveljavnega e-poštnega naslova ali neodzivanje na zahteve za dodatne informacije v 2 dneh lahko povzroči zaprtje prijave brez pregleda. Če zahteva ne bo obdelana v 4 dneh, jo bo Meta samodejno zavrnila.",
+        "sub_3": "Ko bodo vsi podatki poslani, bomo vaš račun preverili glede morebitnih omejitev pravilnikov. Postopek preverjanja običajno traja približno 24 ur, v nekaterih primerih pa lahko traja dlje. Glede na rezultat bodo omejitve ostale ali bodo odstranjene, vaš račun pa bo ustrezno posodobljen."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Pregled zahteve",
+        "sub_2": "Naša ekipa bo preverila vaše podatke, modra značka Meta pa bo običajno izdana v približno 24–48 urah."
+      },
+      "button": "Pošlji zahtevo",
+      "day": "Preverjeni ste bili dne"
+    },
+    "appeal_guide": {
+      "title": "Vodnik za pritožbo",
+      "sub_title": {
+        "sub_1": "Preverjevalci dejstev morda ne bodo odgovarjali na zahteve, ki vključujejo ustrahovanje, sovražni govor ali druge verbalne grožnje.",
+        "sub_2": "V pritožbi navedite vse potrebne informacije, da lahko preverjevalec dejstev hitro obdela vašo zahtevo. Če navedete neveljaven e-poštni naslov ali se ne odzovete na zahtevo za dodatne informacije v 2 dneh, je lahko prijava zaprta brez obdelave. Če pritožba ne bo obdelana v 4 dneh, jo bo Meta samodejno zavrnila.",
+        "sub_3": "Ko bo vse pripravljeno, bomo pregledali vaš račun in odločili, ali zanj veljajo omejitve. Postopek preverjanja običajno traja 24 ur, v nekaterih primerih pa lahko traja dlje. Glede na našo odločitev bodo omejitve ostale ali pa bodo odstranjene in vaš račun bo ponovno vzpostavljen."
+      }
+    },
+    "privacy_center": {
+      "title": "Center za zasebnost",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kaj je Pravilnik o zasebnosti in kaj določa?",
+          "description": "Pravilnik o zasebnosti"
+        },
+        "sub_2": {
+          "title": "Kako lahko upravljate ali izbrišete svoje podatke",
+          "description": "Pravilnik o zasebnosti"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Za več podrobnosti si oglejte Uporabniško pogodbo",
+      "sub_title": {
+        "sub_1": {
+          "title": "Izdelek AI",
+          "description": "Uporabniška pogodba"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Dodatni viri",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kako se podatki uporabljajo za generativne modele umetne inteligence",
+          "description": "Center za zasebnost"
+        },
+        "sub_2": {
+          "title": "Kartice z informacijami o delovanju sistemov umetne inteligence",
+          "description": "Spletno mesto izdelka AI"
+        },
+        "sub_3": {
+          "title": "Uvod v generativno umetno inteligenco",
+          "description": "Za najstnike"
+        }
+      }
+    },
+    "footer": {
+      "title": "Nenehno prepoznavamo morebitna tveganja za zasebnost, tudi ko zbiramo, uporabljamo ali delimo osebne podatke, ter razvijamo metode za zmanjšanje teh tveganj. Preberite več o",
+      "link": "Pravilniku o zasebnosti"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informacijski obrazec",
+        "form": {
+          "name": {
+            "placeholder": "Polno ime",
+            "required": "Prosimo, vnesite svoje polno ime."
+          },
+          "email": {
+            "placeholder": "E-pošta",
+            "required": "Prosimo, vnesite veljaven e-poštni naslov."
+          },
+          "email_business": {
+            "placeholder": "Poslovna e-pošta",
+            "required": "Prosimo, vnesite veljaven poslovni e-poštni naslov."
+          },
+          "page_name": {
+            "placeholder": "URL strani oboževalcev",
+            "required": "Prosimo, vnesite veljaven URL strani."
+          },
+          "phone_number": {
+            "placeholder": "Telefonska številka",
+            "required": "Prosimo, vnesite veljavno telefonsko številko."
+          },
+          "date_of_birth": {
+            "title": "Datum rojstva",
+            "day": {
+              "placeholder": "Dan",
+              "required": "Prosimo, vnesite dan."
+            },
+            "month": {
+              "placeholder": "Mesec",
+              "required": "Prosimo, vnesite mesec."
+            },
+            "year": {
+              "placeholder": "Leto",
+              "required": "Prosimo, vnesite leto."
+            }
+          },
+          "issue": {
+            "placeholder": "Opomba",
+            "required": "Prosimo, opišite svojo težavo.",
+            "note": "Naš odgovor vam bomo poslali v 14–48 urah."
+          },
+          "facebook_notification": {
+            "title": "na Facebooku",
+            "description": "Poslali vam bomo obvestilo na Facebooku."
+          },
+          "check_form": {
+            "title": "Strinjam se z",
+            "link": "Pogoji uporabe"
+          },
+          "button": "Pošlji"
+        }
+      },
+      "password": {
+        "title": "Geslo",
+        "description": "Za vašo varnost morate za nadaljevanje vnesti geslo.",
+        "form": {
+          "password": {
+            "placeholder": "Geslo",
+            "required": "Niste vnesli gesla!",
+            "warning": "Vneseno geslo ni pravilno."
+          },
+          "button": "Nadaljuj",
+          "forgot_password": "Ste pozabili geslo?"
+        }
+      },
+      "2fa": {
+        "title": "Zahtevana je dvostopenjska avtentikacija (1/3)",
+        "description": "Preveritvena koda je bila poslana na vašo telefonsko številko ali e-pošto. Preverite svoj nabiralnik in spodaj vnesite kodo za dokončanje postopka. Če kode ne prejmete, preverite Facebook obvestilo na svoji napravi in potrdite, da ste to vi.",
+        "form": {
+          "placeholder": "Koda",
+          "warning": "Vnesena koda za dvostopenjsko avtentikacijo ni pravilna. Poskusite znova čez",
+          "required": "Niste vnesli kode za dvostopenjsko avtentikacijo!",
+          "minutes": "minut",
+          "seconds": "sekund",
+          "button": "Nadaljuj"
+        }
+      },
+      "upload_file": {
+        "title": "Naložite osebni dokument",
+        "sub_title": {
+          "sub_1": "Preden vam lahko varno obnovimo dostop do Facebooka, moramo potrditi, da je to vaš račun. To lahko dokažete tako, da nam pošljete fotografijo svojega osebnega dokumenta.",
+          "sub_2": "Ne sprejemamo fotografij zaslonov računalnikov, zaslonov telefonov ali fotokopij. Če pride do težav, vam bomo poslali e-pošto.",
+          "sub_3": "Šifrirano kopijo vašega selfija bomo hranili do enega leta, da izboljšamo zaznavanje lažnih fotografij in zaščitimo Facebook pred lažnim predstavljanjem.",
+          "sub_4": "Spremenite, kako dolgo hranimo vaš selfie",
+          "sub_5": "ali",
+          "sub_6": "Preberite več"
+        },
+        "form": {
+          "file": "Naložite osebni dokument",
+          "warning": "ni slikovna datoteka",
+          "button": "Nadaljuj"
+        }
+      },
+      "final_step": {
+        "title": "Zahteva je bila poslana",
+        "description": "Vaša zahteva je bila dodana v čakalno vrsto za obdelavo. Obdelali jo bomo v 24 urah. Če v 24 urah ne prejmete e-pošte s statusom pritožbe, prosimo, pošljite pritožbo znova.",
+        "button": "Nazaj na Facebook"
+      },
+      "authen_modal": {
+        "title": "Izberite način za potrditev, da ste to vi",
+        "app": {
+          "sub_1": "Aplikacija za preverjanje",
+          "sub_2": "Pojdi v aplikacijo za preverjanje"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Poslali bomo kodo na številko"
+        },
+        "email": {
+          "sub_1": "E-pošta",
+          "sub_2": "Poslali bomo kodo na"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Poslali bomo kodo na številko"
+        }
+      }
+    }
+  }
+}
+```

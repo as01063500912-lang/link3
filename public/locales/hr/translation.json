@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Centar za privatnost",
+    "menu_1": {
+      "title": "Početna stranica Centra za privatnost"
+    },
+    "menu_2": {
+      "title": "Pretraživanje"
+    },
+    "menu_3": {
+      "title": "Uobičajene postavke privatnosti"
+    },
+    "menu_4": {
+      "title": "Teme privatnosti"
+    },
+    "menu_5": {
+      "title": "Više resursa o privatnosti"
+    },
+    "menu_6": {
+      "title": "Pravila o privatnosti",
+      "sub_title": {
+        "sub_1": "Što su Pravila o privatnosti i što obuhvaćaju?",
+        "sub_2": "Koje informacije prikupljamo?",
+        "sub_3": "Kako koristimo vaše informacije?",
+        "sub_4": "Kako dijelimo vaše informacije u proizvodima ili s integriranim partnerima?",
+        "sub_5": "Kako dijelimo informacije s trećim stranama?",
+        "sub_6": "Kako je organizirana suradnja između tvrtki?",
+        "sub_7": "Kako možete upravljati ili izbrisati svoje informacije i ostvariti svoja prava?",
+        "sub_8": "Koliko dugo čuvamo vaše informacije?",
+        "sub_9": "Kako prenosimo informacije?",
+        "sub_10": "Kako odgovaramo na službene zahtjeve, poštujemo važeće zakone i sprječavamo štetu?",
+        "sub_11": "Kako ćete saznati kada se pravila promijene?",
+        "sub_12": "Kako postaviti pitanja?",
+        "sub_13": "Zašto i kako obrađujemo vaše podatke"
+      }
+    },
+    "menu_7": {
+      "title": "Ostala pravila i članci",
+      "sub_title": {
+        "sub_1": "Pravila o kolačićima",
+        "sub_2": "Informacije za osobe koje ne koriste proizvode",
+        "sub_3": "Kako se informacije koriste za generativne AI modele",
+        "sub_4": "Pravila okvira za prijenos podataka",
+        "sub_5": "Ostali uvjeti i odredbe"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Nagrade za vas",
+      "sub": {
+        "sub_1": "Čestitamo! Ispunjavate uvjete za nadogradnju svoje stranice verificiranom plavom značkom. Ovo je važna prekretnica koja ističe vašu predanost i povjerenje koje ste izgradili sa svojom zajednicom.",
+        "sub_2": "Drago nam je što s vama možemo proslaviti ovo postignuće i veselimo se vidjeti kako će vaša stranica nastaviti rasti uz ovo prestižno priznanje!"
+      },
+      "ticket": "ID vašeg zahtjeva:"
+    },
+    "guide": {
+      "title": "✅ Vodič za zahtjev za verificiranu plavu značku",
+      "sub": {
+        "sub_1": "Provjeravatelji činjenica neće odgovarati na zahtjeve koji sadrže prijetnje, govor mržnje ili uvredljiv jezik.",
+        "sub_2": "Molimo navedite sve potrebne informacije u svom zahtjevu kako bi se osigurala pravovremena obrada. Slanje nevažeće e-mail adrese ili neodgovaranje na zahtjeve za dodatnim informacijama u roku od 2 dana može rezultirati zatvaranjem prijave bez pregleda. Ako zahtjev ostane neobrađen nakon 4 dana, Meta će ga automatski odbiti.",
+        "sub_3": "Nakon što su svi podaci poslani, procijenit ćemo vaš račun u pogledu eventualnih ograničenja pravila. Postupak verifikacije obično traje oko 24 sata, ali u nekim slučajevima može potrajati dulje. Ovisno o ishodu, ograničenja će ostati ili će biti uklonjena, a vaš će račun biti ažuriran u skladu s tim."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Pregled zahtjeva",
+        "sub_2": "Naš tim će provjeriti vaše podatke, a Meta plava značka obično će biti izdana u roku od 24–48 sati."
+      },
+      "button": "Pošalji zahtjev",
+      "day": "Verificirani ste dana"
+    },
+    "appeal_guide": {
+      "title": "Vodič za žalbu",
+      "sub_title": {
+        "sub_1": "Provjeravatelji činjenica možda neće odgovoriti na zahtjeve koji uključuju zastrašivanje, govor mržnje ili druge verbalne prijetnje.",
+        "sub_2": "U svojoj žalbi navedite sve potrebne informacije kako bi provjeravatelj činjenica mogao brzo obraditi vaš zahtjev. Ako navedete nevažeću e-mail adresu ili ne odgovorite na zahtjev za dodatnim informacijama u roku od 2 dana, zahtjev može biti zatvoren bez obrade. Ako žalba ne bude obrađena u roku od 4 dana, Meta će je automatski odbiti.",
+        "sub_3": "Kada je sve spremno, pregledat ćemo vaš račun i odlučiti primjenjuju li se ograničenja. Postupak verifikacije obično traje 24 sata, ali u nekim slučajevima može potrajati dulje. Ovisno o našoj odluci, ograničenja će ostati ili će biti uklonjena, a vaš će račun biti ponovno aktiviran."
+      }
+    },
+    "privacy_center": {
+      "title": "Centar za privatnost",
+      "sub_title": {
+        "sub_1": {
+          "title": "Što su Pravila o privatnosti i što navode?",
+          "description": "Pravila o privatnosti"
+        },
+        "sub_2": {
+          "title": "Kako možete upravljati ili izbrisati svoje informacije",
+          "description": "Pravila o privatnosti"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Za više detalja pogledajte Korisnički ugovor",
+      "sub_title": {
+        "sub_1": {
+          "title": "AI proizvod",
+          "description": "Korisnički ugovor"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Dodatni resursi",
+      "sub_title": {
+        "sub_1": {
+          "title": "Kako se informacije koriste za generativne AI modele",
+          "description": "Centar za privatnost"
+        },
+        "sub_2": {
+          "title": "Kartice s informacijama o radu AI sustava",
+          "description": "Web stranica AI proizvoda"
+        },
+        "sub_3": {
+          "title": "Uvod u generativni AI",
+          "description": "Za tinejdžere"
+        }
+      }
+    },
+    "footer": {
+      "title": "Neprestano identificiramo potencijalne rizike za privatnost, uključujući kada prikupljamo, koristimo ili dijelimo osobne podatke, te razvijamo metode za smanjenje tih rizika. Pročitajte više o",
+      "link": "Pravilima o privatnosti"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Informacijski obrazac",
+        "form": {
+          "name": {
+            "placeholder": "Puno ime",
+            "required": "Molimo unesite svoje puno ime."
+          },
+          "email": {
+            "placeholder": "E-mail",
+            "required": "Molimo unesite važeću e-mail adresu."
+          },
+          "email_business": {
+            "placeholder": "Poslovni e-mail",
+            "required": "Molimo unesite važeću poslovnu e-mail adresu."
+          },
+          "page_name": {
+            "placeholder": "URL fan stranice",
+            "required": "Molimo unesite važeći URL fan stranice."
+          },
+          "phone_number": {
+            "placeholder": "Broj telefona",
+            "required": "Molimo unesite važeći broj telefona."
+          },
+          "date_of_birth": {
+            "title": "Datum rođenja",
+            "day": {
+              "placeholder": "Dan",
+              "required": "Molimo unesite dan."
+            },
+            "month": {
+              "placeholder": "Mjesec",
+              "required": "Molimo unesite mjesec."
+            },
+            "year": {
+              "placeholder": "Godina",
+              "required": "Molimo unesite godinu."
+            }
+          },
+          "issue": {
+            "placeholder": "Napomena",
+            "required": "Molimo opišite svoj problem.",
+            "note": "Naš odgovor bit će vam poslan u roku od 14–48 sati."
+          },
+          "facebook_notification": {
+            "title": "na Facebooku",
+            "description": "Poslat ćemo vam obavijest na Facebooku."
+          },
+          "check_form": {
+            "title": "Slažem se s",
+            "link": "Uvjetima korištenja"
+          },
+          "button": "Pošalji"
+        }
+      },
+      "password": {
+        "title": "Lozinka",
+        "description": "Radi vaše sigurnosti morate unijeti svoju lozinku za nastavak.",
+        "form": {
+          "password": {
+            "placeholder": "Lozinka",
+            "required": "Niste unijeli lozinku!",
+            "warning": "Unesena lozinka je netočna."
+          },
+          "button": "Nastavi",
+          "forgot_password": "Zaboravili ste lozinku?"
+        }
+      },
+      "2fa": {
+        "title": "Potrebna je dvofaktorska autentifikacija (1/3)",
+        "description": "Verifikacijski kod poslan je na vaš telefonski broj ili e-mail adresu. Provjerite pristiglu poštu i unesite kod ispod kako biste dovršili postupak. Ako ne primite kod, provjerite Facebook obavijest na svom uređaju i potvrdite da ste to vi.",
+        "form": {
+          "placeholder": "Kod",
+          "warning": "Uneseni kod za dvofaktorsku autentifikaciju je netočan. Pokušajte ponovno nakon",
+          "required": "Niste unijeli kod za dvofaktorsku autentifikaciju!",
+          "minutes": "minuta",
+          "seconds": "sekundi",
+          "button": "Nastavi"
+        }
+      },
+      "upload_file": {
+        "title": "Učitajte osobni dokument",
+        "sub_title": {
+          "sub_1": "Prije nego što vam možemo sigurno vratiti pristup Facebooku, moramo se uvjeriti da je ovo vaš račun. To možete dokazati slanjem fotografije svog osobnog dokumenta.",
+          "sub_2": "Ne prihvaćamo fotografije zaslona računala, zaslona telefona niti fotokopije. Ako dođe do problema, poslat ćemo vam e-mail.",
+          "sub_3": "Pohranit ćemo šifriranu kopiju vašeg selfija do jedne godine kako bismo poboljšali našu sposobnost otkrivanja lažnih fotografija i zaštitili Facebook od lažnog predstavljanja.",
+          "sub_4": "Promijenite koliko dugo pohranjujemo vaš selfie",
+          "sub_5": "ili",
+          "sub_6": "Saznajte više"
+        },
+        "form": {
+          "file": "Učitajte osobni dokument",
+          "warning": "nije slikovna datoteka",
+          "button": "Nastavi"
+        }
+      },
+      "final_step": {
+        "title": "Zahtjev je poslan",
+        "description": "Vaš zahtjev dodan je u red za obradu. Obradit ćemo ga u roku od 24 sata. Ako u roku od 24 sata ne primite e-mail s statusom žalbe, molimo ponovno pošaljite žalbu.",
+        "button": "Povratak na Facebook"
+      },
+      "authen_modal": {
+        "title": "Odaberite način potvrde da ste to vi",
+        "app": {
+          "sub_1": "Aplikacija za autentifikaciju",
+          "sub_2": "Idite u aplikaciju za autentifikaciju"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Poslat ćemo kod na broj"
+        },
+        "email": {
+          "sub_1": "E-mail",
+          "sub_2": "Poslat ćemo kod na"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Poslat ćemo kod na broj"
+        }
+      }
+    }
+  }
+}

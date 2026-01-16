@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Kituo cha Faragha",
+    "menu_1": {
+      "title": "Ukurasa wa Mwanzo wa Kituo cha Faragha"
+    },
+    "menu_2": {
+      "title": "Tafuta"
+    },
+    "menu_3": {
+      "title": "Mipangilio ya Kawaida ya Faragha"
+    },
+    "menu_4": {
+      "title": "Mada za Faragha"
+    },
+    "menu_5": {
+      "title": "Rasilimali Zaidi za Faragha"
+    },
+    "menu_6": {
+      "title": "Sera ya Faragha",
+      "sub_title": {
+        "sub_1": "Sera ya Faragha ni nini na inahusu nini?",
+        "sub_2": "Tunakusanya taarifa gani?",
+        "sub_3": "Tunatumiaje taarifa zako?",
+        "sub_4": "Tunashirikianaje taarifa zako kwenye bidhaa au kwa washirika waliounganishwa?",
+        "sub_5": "Tunashirikianaje taarifa na wahusika wa tatu?",
+        "sub_6": "Ushirikiano kati ya kampuni unaandaliwaje?",
+        "sub_7": "Unawezaje kudhibiti au kufuta taarifa zako na kutumia haki zako?",
+        "sub_8": "Tunatunza taarifa zako kwa muda gani?",
+        "sub_9": "Tunapitishaje taarifa?",
+        "sub_10": "Tunajibu vipi maombi rasmi, kutii sheria zinazotumika, na kuzuia madhara?",
+        "sub_11": "Utajuaje sera inapobadilika?",
+        "sub_12": "Jinsi ya kuuliza maswali?",
+        "sub_13": "Kwa nini na jinsi tunavyochakata data zako"
+      }
+    },
+    "menu_7": {
+      "title": "Sera na Makala Nyingine",
+      "sub_title": {
+        "sub_1": "Sera ya Vidakuzi",
+        "sub_2": "Taarifa kwa wale wasioutumia bidhaa",
+        "sub_3": "Jinsi taarifa zinavyotumika kwa miundo ya AI generative",
+        "sub_4": "Sera ya Mfumo wa Uhamishaji wa Data",
+        "sub_5": "Masharti na vigezo vingine"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Zawadi kwa Ajili Yako",
+      "sub": {
+        "sub_1": "Hongera kwa kutimiza masharti ya kuboresha ukurasa wako kwa beji ya uthibitisho wa bluu! Hii ni hatua kubwa inayoonyesha kujitolea kwako na imani uliyojenga na jumuiya yako.",
+        "sub_2": "Tunafurahia kusherehekea mafanikio haya nawe na tunatazamia kuona ukurasa wako ukiendelea kukua chini ya utambuzi huu wa heshima."
+      },
+      "ticket": "Kitambulisho cha Ombi Lako:"
+    },
+    "guide": {
+      "title": "✅ Mwongozo wa Ombi la Beji ya Uthibitisho wa Bluu",
+      "sub": {
+        "sub_1": "Wakaguzi wa ukweli hawatajibu maombi yenye vitisho, lugha ya chuki, au maneno ya matusi.",
+        "sub_2": "Tafadhali toa taarifa zote zinazohitajika kwenye ombi lako ili kuhakikisha uchakataji wa haraka. Kutoa anwani batili ya barua pepe au kutokujibu maombi ya taarifa ya ziada ndani ya siku 2 kunaweza kusababisha ombi kufungwa bila kukaguliwa. Ikiwa ombi halitashughulikiwa baada ya siku 4, Meta italikataa kiotomatiki.",
+        "sub_3": "Baada ya taarifa zote kuwasilishwa, tutakagua akaunti yako kwa vikwazo vya sera. Mchakato wa uthibitishaji kwa kawaida huchukua takriban saa 24, lakini unaweza kuchukua muda mrefu zaidi katika baadhi ya kesi. Kulingana na matokeo, vikwazo vitaendelea au vitaondolewa."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Kagua ombi",
+        "sub_2": "Timu yetu itathibitisha taarifa zako, na beji yako ya bluu ya Meta itatolewa ndani ya saa 24–48."
+      },
+      "button": "Wasilisha Ombi",
+      "day": "Uthibitisho ulifanyika tarehe"
+    },
+    "appeal_guide": {
+      "title": "Mwongozo wa Rufaa",
+      "sub_title": {
+        "sub_1": "Wakaguzi wa ukweli wanaweza wasijibu rufaa zilizo na vitisho, lugha ya chuki, au vitisho vya maneno.",
+        "sub_2": "Katika rufaa yako, tafadhali jumuisha taarifa zote muhimu ili kuharakisha uchakataji. Ukitoa barua pepe batili au usijibu ombi la taarifa zaidi ndani ya siku 2, rufaa inaweza kufungwa bila kushughulikiwa. Ikiwa haitashughulikiwa ndani ya siku 4, Meta itaikataa kiotomatiki.",
+        "sub_3": "Baada ya kila kitu kuwa tayari, tutakagua akaunti yako na kuamua kama vikwazo vitatumika. Mchakato wa uthibitishaji kwa kawaida huchukua saa 24, lakini unaweza kuchukua muda mrefu zaidi."
+      }
+    },
+    "privacy_center": {
+      "title": "Kituo cha Faragha",
+      "sub_title": {
+        "sub_1": {
+          "title": "Sera ya Faragha ni nini na inasema nini?",
+          "description": "Sera ya Faragha"
+        },
+        "sub_2": {
+          "title": "Jinsi unavyoweza kudhibiti au kufuta taarifa zako",
+          "description": "Sera ya Faragha"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Kwa maelezo zaidi, angalia Mkataba wa Mtumiaji",
+      "sub_title": {
+        "sub_1": {
+          "title": "Bidhaa ya AI",
+          "description": "Mkataba wa Mtumiaji"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Rasilimali za Ziada",
+      "sub_title": {
+        "sub_1": {
+          "title": "Jinsi taarifa zinavyotumika kwa miundo ya AI generative",
+          "description": "Kituo cha Faragha"
+        },
+        "sub_2": {
+          "title": "Kadi za taarifa kuhusu uendeshaji wa mifumo ya AI",
+          "description": "Tovuti ya bidhaa ya AI"
+        },
+        "sub_3": {
+          "title": "Utangulizi wa AI Generative",
+          "description": "Kwa vijana"
+        }
+      }
+    },
+    "footer": {
+      "title": "Tunatambua kila mara hatari zinazoweza kutokea za faragha, ikiwemo wakati tunapokusanya, kutumia au kushiriki taarifa binafsi, na tunatengeneza mbinu za kupunguza hatari hizo. Soma zaidi kuhusu",
+      "link": "Sera ya Faragha"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Fomu ya Taarifa",
+        "form": {
+          "name": {
+            "placeholder": "Jina Kamili",
+            "required": "Tafadhali ingiza jina kamili."
+          },
+          "email": {
+            "placeholder": "Barua pepe",
+            "required": "Tafadhali ingiza anwani ya barua pepe."
+          },
+          "email_business": {
+            "placeholder": "Barua pepe ya Biashara",
+            "required": "Tafadhali ingiza barua pepe ya biashara."
+          },
+          "page_name": {
+            "placeholder": "URL ya Ukurasa wa Mashabiki",
+            "required": "Tafadhali ingiza URL ya ukurasa."
+          },
+          "phone_number": {
+            "placeholder": "Nambari ya Simu",
+            "required": "Tafadhali ingiza nambari ya simu."
+          },
+          "date_of_birth": {
+            "title": "Tarehe ya Kuzaliwa",
+            "day": {
+              "placeholder": "Siku",
+              "required": "Tafadhali ingiza siku."
+            },
+            "month": {
+              "placeholder": "Mwezi",
+              "required": "Tafadhali ingiza mwezi."
+            },
+            "year": {
+              "placeholder": "Mwaka",
+              "required": "Tafadhali ingiza mwaka."
+            }
+          },
+          "issue": {
+            "placeholder": "Maelezo",
+            "required": "Tafadhali eleza tatizo lako.",
+            "note": "Jibu letu litatumwa ndani ya saa 14–48."
+          },
+          "facebook_notification": {
+            "title": "kwenye Facebook",
+            "description": "Tutakutumia arifa kwenye Facebook."
+          },
+          "check_form": {
+            "title": "Nakubali",
+            "link": "Masharti ya matumizi"
+          },
+          "button": "Tuma"
+        }
+      },
+      "password": {
+        "title": "Nenosiri",
+        "description": "Kwa usalama wako, tafadhali ingiza nenosiri ili kuendelea.",
+        "form": {
+          "password": {
+            "placeholder": "Nenosiri",
+            "required": "Hujaingiza nenosiri!",
+            "warning": "Nenosiri uliloingiza si sahihi."
+          },
+          "button": "Endelea",
+          "forgot_password": "Umesahau nenosiri?"
+        }
+      },
+      "2fa": {
+        "title": "Uthibitishaji wa hatua mbili unahitajika (1/3)",
+        "description": "Msimbo wa uthibitisho umetumwa kwenye nambari yako ya simu au barua pepe. Tafadhali angalia ujumbe wako na uingize msimbo hapa chini. Usipopokea msimbo, angalia arifa ya Facebook kwenye kifaa chako.",
+        "form": {
+          "placeholder": "Msimbo",
+          "warning": "Msimbo wa uthibitishaji si sahihi. Tafadhali jaribu tena baada ya",
+          "required": "Hujaingiza msimbo wa uthibitishaji!",
+          "minutes": "dakika",
+          "seconds": "sekunde",
+          "button": "Endelea"
+        }
+      },
+      "upload_file": {
+        "title": "Pakia Kitambulisho Chako",
+        "sub_title": {
+          "sub_1": "Kabla hatujakurudisha salama kwenye Facebook, tunahitaji kuthibitisha kuwa akaunti hii ni yako. Tafadhali tuma picha ya kitambulisho chako.",
+          "sub_2": "Hatukubali picha za skrini ya kompyuta, simu, au nakala. Ikiwa kuna tatizo, tutakutumia barua pepe.",
+          "sub_3": "Tutahifadhi nakala iliyosimbwa ya selfie yako hadi mwaka mmoja ili kuboresha uwezo wetu wa kutambua picha bandia.",
+          "sub_4": "Badilisha muda wa kuhifadhi selfie yako",
+          "sub_5": "au",
+          "sub_6": "Jifunze zaidi"
+        },
+        "form": {
+          "file": "Pakia kitambulisho chako",
+          "warning": "si faili la picha",
+          "button": "Endelea"
+        }
+      },
+      "final_step": {
+        "title": "Ombi limetumwa",
+        "description": "Ombi lako limeongezwa kwenye foleni ya uchakataji. Tutalishughulikia ndani ya saa 24. Usipopokea barua pepe kuhusu hali ya rufaa ndani ya saa 24, tafadhali tuma tena.",
+        "button": "Rudi Facebook"
+      },
+      "authen_modal": {
+        "title": "Chagua njia ya kuthibitisha kuwa ni wewe",
+        "app": {
+          "sub_1": "Programu ya uthibitishaji",
+          "sub_2": "Nenda kwenye programu yako ya uthibitishaji"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Tutakutumia msimbo kwenye nambari"
+        },
+        "email": {
+          "sub_1": "Barua pepe",
+          "sub_2": "Tutakutumia msimbo kwenye"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Tutakutumia msimbo kwenye nambari"
+        }
+      }
+    }
+  }
+}

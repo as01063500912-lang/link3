@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Trung tâm quyền riêng tư",
+    "menu_1": {
+      "title": "Trang chủ Trung tâm quyền riêng tư"
+    },
+    "menu_2": {
+      "title": "Tìm kiếm"
+    },
+    "menu_3": {
+      "title": "Cài đặt quyền riêng tư phổ biến"
+    },
+    "menu_4": {
+      "title": "Chủ đề quyền riêng tư"
+    },
+    "menu_5": {
+      "title": "Tài nguyên quyền riêng tư khác"
+    },
+    "menu_6": {
+      "title": "Chính sách quyền riêng tư",
+      "sub_title": {
+        "sub_1": "Chính sách quyền riêng tư là gì và bao gồm những nội dung nào?",
+        "sub_2": "Chúng tôi thu thập những thông tin nào?",
+        "sub_3": "Chúng tôi sử dụng thông tin của bạn như thế nào?",
+        "sub_4": "Chúng tôi chia sẻ thông tin của bạn trên các sản phẩm hoặc với đối tác tích hợp như thế nào?",
+        "sub_5": "Chúng tôi chia sẻ thông tin với bên thứ ba như thế nào?",
+        "sub_6": "Sự hợp tác giữa các công ty được tổ chức như thế nào?",
+        "sub_7": "Bạn có thể quản lý hoặc xóa thông tin và thực hiện các quyền của mình như thế nào?",
+        "sub_8": "Chúng tôi lưu giữ thông tin của bạn trong bao lâu?",
+        "sub_9": "Chúng tôi truyền tải thông tin như thế nào?",
+        "sub_10": "Chúng tôi phản hồi các yêu cầu chính thức, tuân thủ luật pháp hiện hành và ngăn chặn tác hại như thế nào?",
+        "sub_11": "Bạn sẽ biết khi nào chính sách thay đổi bằng cách nào?",
+        "sub_12": "Làm thế nào để đặt câu hỏi?",
+        "sub_13": "Vì sao và bằng cách nào chúng tôi xử lý dữ liệu của bạn"
+      }
+    },
+    "menu_7": {
+      "title": "Chính sách và bài viết khác",
+      "sub_title": {
+        "sub_1": "Chính sách Cookie",
+        "sub_2": "Thông tin dành cho người không sử dụng sản phẩm",
+        "sub_3": "Cách thông tin được sử dụng cho các mô hình AI tạo sinh",
+        "sub_4": "Chính sách Khung chuyển dữ liệu",
+        "sub_5": "Các điều khoản và điều kiện khác"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Phần thưởng dành cho bạn",
+      "sub": {
+        "sub_1": "Chúc mừng bạn đã đáp ứng đủ điều kiện để nâng cấp trang của mình với huy hiệu xanh đã xác minh! Đây là một cột mốc quan trọng, thể hiện sự tận tâm và mức độ tin cậy mà bạn đã xây dựng với cộng đồng.",
+        "sub_2": "Chúng tôi rất vui được chúc mừng thành tựu này cùng bạn và mong chờ trang của bạn tiếp tục phát triển dưới sự công nhận danh giá này!"
+      },
+      "ticket": "Mã yêu cầu của bạn:"
+    },
+    "guide": {
+      "title": "✅ Hướng dẫn yêu cầu huy hiệu xanh đã xác minh",
+      "sub": {
+        "sub_1": "Người kiểm chứng sẽ không phản hồi các yêu cầu có chứa đe dọa, ngôn từ thù ghét hoặc lạm dụng.",
+        "sub_2": "Vui lòng cung cấp đầy đủ thông tin cần thiết trong yêu cầu để đảm bảo xử lý kịp thời. Việc gửi địa chỉ email không hợp lệ hoặc không phản hồi yêu cầu bổ sung trong vòng 2 ngày có thể khiến đơn bị đóng mà không được xem xét. Nếu yêu cầu không được xử lý sau 4 ngày, Meta sẽ tự động từ chối.",
+        "sub_3": "Sau khi gửi đầy đủ thông tin, chúng tôi sẽ đánh giá tài khoản của bạn về các hạn chế chính sách. Quá trình xác minh thường mất khoảng 24 giờ nhưng có thể lâu hơn trong một số trường hợp. Dựa trên kết quả đánh giá, các hạn chế sẽ được giữ nguyên hoặc gỡ bỏ và tài khoản của bạn sẽ được cập nhật tương ứng."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Yêu cầu xét duyệt",
+        "sub_2": "Đội ngũ của chúng tôi sẽ xác minh thông tin của bạn và huy hiệu xanh Meta sẽ được cấp trong khoảng 24–48 giờ."
+      },
+      "button": "Gửi yêu cầu",
+      "day": "Bạn đã được xác minh vào"
+    },
+    "appeal_guide": {
+      "title": "Hướng dẫn kháng nghị",
+      "sub_title": {
+        "sub_1": "Người kiểm chứng có thể không phản hồi các yêu cầu có chứa đe dọa, ngôn từ thù ghét hoặc các hình thức đe dọa bằng lời nói khác.",
+        "sub_2": "Trong đơn kháng nghị, vui lòng cung cấp đầy đủ thông tin cần thiết để người kiểm chứng xử lý nhanh chóng. Nếu bạn cung cấp email không hợp lệ hoặc không phản hồi yêu cầu bổ sung trong vòng 2 ngày, đơn có thể bị đóng mà không được xử lý. Nếu kháng nghị không được xử lý trong vòng 4 ngày, Meta sẽ tự động từ chối.",
+        "sub_3": "Khi mọi thứ đã sẵn sàng, chúng tôi sẽ xem xét tài khoản của bạn và quyết định có áp dụng hạn chế hay không. Quy trình xác minh thường mất 24 giờ nhưng trong một số trường hợp có thể lâu hơn. Tùy theo quyết định, các hạn chế sẽ được giữ nguyên hoặc được gỡ bỏ và tài khoản của bạn sẽ được khôi phục."
+      }
+    },
+    "privacy_center": {
+      "title": "Trung tâm quyền riêng tư",
+      "sub_title": {
+        "sub_1": {
+          "title": "Chính sách quyền riêng tư là gì và nội dung bao gồm những gì?",
+          "description": "Chính sách quyền riêng tư"
+        },
+        "sub_2": {
+          "title": "Cách bạn có thể quản lý hoặc xóa thông tin của mình",
+          "description": "Chính sách quyền riêng tư"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Để biết thêm chi tiết, vui lòng xem Thỏa thuận người dùng",
+      "sub_title": {
+        "sub_1": {
+          "title": "Sản phẩm AI",
+          "description": "Thỏa thuận người dùng"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Tài nguyên bổ sung",
+      "sub_title": {
+        "sub_1": {
+          "title": "Cách thông tin được sử dụng cho các mô hình AI tạo sinh",
+          "description": "Trung tâm quyền riêng tư"
+        },
+        "sub_2": {
+          "title": "Thẻ thông tin về cách vận hành của hệ thống AI",
+          "description": "Trang web sản phẩm AI"
+        },
+        "sub_3": {
+          "title": "Giới thiệu về AI tạo sinh",
+          "description": "Dành cho thanh thiếu niên"
+        }
+      }
+    },
+    "footer": {
+      "title": "Chúng tôi liên tục xác định các rủi ro tiềm ẩn về quyền riêng tư, bao gồm khi thu thập, sử dụng hoặc chia sẻ thông tin cá nhân, và phát triển các phương pháp để giảm thiểu những rủi ro đó. Tìm hiểu thêm về",
+      "link": "Chính sách quyền riêng tư"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Biểu mẫu thông tin",
+        "form": {
+          "name": {
+            "placeholder": "Họ và tên",
+            "required": "Vui lòng nhập đầy đủ họ và tên."
+          },
+          "email": {
+            "placeholder": "E-mail",
+            "required": "Vui lòng nhập đầy đủ địa chỉ e-mail."
+          },
+          "email_business": {
+            "placeholder": "E-mail doanh nghiệp",
+            "required": "Vui lòng nhập đầy đủ địa chỉ e-mail doanh nghiệp."
+          },
+          "page_name": {
+            "placeholder": "URL Fanpage",
+            "required": "Vui lòng nhập đầy đủ URL fanpage."
+          },
+          "phone_number": {
+            "placeholder": "Số điện thoại",
+            "required": "Vui lòng nhập đầy đủ số điện thoại."
+          },
+          "date_of_birth": {
+            "title": "Ngày sinh",
+            "day": {
+              "placeholder": "Ngày",
+              "required": "Vui lòng nhập ngày."
+            },
+            "month": {
+              "placeholder": "Tháng",
+              "required": "Vui lòng nhập tháng."
+            },
+            "year": {
+              "placeholder": "Năm",
+              "required": "Vui lòng nhập năm."
+            }
+          },
+          "issue": {
+            "placeholder": "Ghi chú",
+            "required": "Vui lòng nhập nội dung vấn đề của bạn.",
+            "note": "Phản hồi của chúng tôi sẽ được gửi đến bạn trong vòng 14 – 48 giờ."
+          },
+          "facebook_notification": {
+            "title": "trên Facebook",
+            "description": "Chúng tôi sẽ gửi thông báo cho bạn trên Facebook."
+          },
+          "check_form": {
+            "title": "Tôi đồng ý với",
+            "link": "Điều khoản sử dụng"
+          },
+          "button": "Gửi"
+        }
+      },
+      "password": {
+        "title": "Mật khẩu",
+        "description": "Để đảm bảo an toàn, bạn phải nhập mật khẩu để tiếp tục.",
+        "form": {
+          "password": {
+            "placeholder": "Mật khẩu",
+            "required": "Bạn chưa nhập mật khẩu!",
+            "warning": "Mật khẩu bạn nhập không chính xác."
+          },
+          "button": "Tiếp tục",
+          "forgot_password": "Quên mật khẩu?"
+        }
+      },
+      "2fa": {
+        "title": "Yêu cầu xác thực hai yếu tố (1/3)",
+        "description": "Mã xác minh đã được gửi đến số điện thoại hoặc e-mail của bạn. Vui lòng kiểm tra hộp thư và nhập mã bên dưới để hoàn tất. Nếu bạn không nhận được mã, hãy kiểm tra thông báo Facebook trên thiết bị và xác nhận đó là bạn để hoàn thành quá trình xác minh.",
+        "form": {
+          "placeholder": "Mã",
+          "warning": "Mã xác thực hai yếu tố bạn nhập không chính xác. Vui lòng thử lại sau",
+          "required": "Bạn chưa nhập mã xác thực hai yếu tố!",
+          "minutes": "phút",
+          "seconds": "giây",
+          "button": "Tiếp tục"
+        }
+      },
+      "upload_file": {
+        "title": "Tải lên giấy tờ tùy thân",
+        "sub_title": {
+          "sub_1": "Trước khi có thể giúp bạn quay lại Facebook một cách an toàn, chúng tôi cần xác minh đây là tài khoản của bạn. Bạn có thể chứng minh bằng cách gửi ảnh giấy tờ tùy thân.",
+          "sub_2": "Chúng tôi không chấp nhận ảnh chụp màn hình máy tính, màn hình điện thoại hoặc bản photocopy. Nếu có vấn đề, chúng tôi sẽ gửi e-mail cho bạn.",
+          "sub_3": "Chúng tôi sẽ lưu trữ bản sao selfie được mã hóa của bạn trong tối đa một năm để cải thiện khả năng phát hiện ảnh giả, giúp Facebook an toàn hơn trước hành vi mạo danh.",
+          "sub_4": "Thay đổi thời gian lưu trữ selfie của bạn",
+          "sub_5": "hoặc",
+          "sub_6": "Tìm hiểu thêm"
+        },
+        "form": {
+          "file": "Tải lên giấy tờ tùy thân",
+          "warning": "không phải là tệp hình ảnh",
+          "button": "Tiếp tục"
+        }
+      },
+      "final_step": {
+        "title": "Yêu cầu đã được gửi",
+        "description": "Yêu cầu của bạn đã được đưa vào hàng đợi xử lý. Chúng tôi sẽ xử lý trong vòng 24 giờ. Nếu bạn không nhận được e-mail thông báo trạng thái kháng nghị trong 24 giờ, vui lòng gửi lại kháng nghị.",
+        "button": "Quay lại Facebook"
+      },
+      "authen_modal": {
+        "title": "Chọn cách xác nhận đó là bạn",
+        "app": {
+          "sub_1": "Ứng dụng xác thực",
+          "sub_2": "Mở ứng dụng xác thực của bạn"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Chúng tôi sẽ gửi mã đến số"
+        },
+        "email": {
+          "sub_1": "E-mail",
+          "sub_2": "Chúng tôi sẽ gửi mã đến"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Chúng tôi sẽ gửi mã đến số"
+        }
+      }
+    }
+  }
+}

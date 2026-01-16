@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Adatvédelmi központ",
+    "menu_1": {
+      "title": "Adatvédelmi központ kezdőlapja"
+    },
+    "menu_2": {
+      "title": "Keresés"
+    },
+    "menu_3": {
+      "title": "Gyakori adatvédelmi beállítások"
+    },
+    "menu_4": {
+      "title": "Adatvédelmi témák"
+    },
+    "menu_5": {
+      "title": "További adatvédelmi források"
+    },
+    "menu_6": {
+      "title": "Adatvédelmi irányelvek",
+      "sub_title": {
+        "sub_1": "Mi az Adatvédelmi irányelvek tartalma, és mire terjed ki?",
+        "sub_2": "Milyen információkat gyűjtünk?",
+        "sub_3": "Hogyan használjuk fel az adataidat?",
+        "sub_4": "Hogyan osztjuk meg az adataidat a termékeken belül vagy integrált partnerekkel?",
+        "sub_5": "Hogyan osztjuk meg az információkat harmadik felekkel?",
+        "sub_6": "Hogyan van megszervezve a vállalatok közötti együttműködés?",
+        "sub_7": "Hogyan kezelheted vagy törölheted az adataidat, és hogyan gyakorolhatod a jogaidat?",
+        "sub_8": "Mennyi ideig őrizzük meg az adataidat?",
+        "sub_9": "Hogyan továbbítjuk az információkat?",
+        "sub_10": "Hogyan válaszolunk a hivatalos megkeresésekre, hogyan tartjuk be az alkalmazandó jogszabályokat, és hogyan előzzük meg a károkat?",
+        "sub_11": "Hogyan értesülsz az irányelvek változásairól?",
+        "sub_12": "Hogyan tehetsz fel kérdéseket?",
+        "sub_13": "Miért és hogyan dolgozzuk fel az adataidat"
+      }
+    },
+    "menu_7": {
+      "title": "Egyéb irányelvek és cikkek",
+      "sub_title": {
+        "sub_1": "Cookie-szabályzat",
+        "sub_2": "Információk azok számára, akik nem használják a termékeket",
+        "sub_3": "Hogyan használjuk fel az adatokat generatív MI-modellekhez",
+        "sub_4": "Adattovábbítási keretrendszer szabályzata",
+        "sub_5": "Egyéb feltételek és kikötések"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Jutalmak számodra",
+      "sub": {
+        "sub_1": "Gratulálunk! Teljesítetted az oldalad ellenőrzött kék jelvénnyel történő frissítéséhez szükséges feltételeket. Ez egy jelentős mérföldkő, amely kiemeli az elkötelezettségedet és a közösséged bizalmát.",
+        "sub_2": "Örömmel ünnepeljük veled ezt az eredményt, és izgatottan várjuk, hogy oldalad tovább növekedjen ezzel az előkelő elismeréssel!"
+      },
+      "ticket": "Kérés azonosítója:"
+    },
+    "guide": {
+      "title": "✅ Útmutató az ellenőrzött kék jelvény igényléséhez",
+      "sub": {
+        "sub_1": "A tényellenőrzők nem válaszolnak fenyegetéseket, gyűlöletbeszédet vagy bántalmazó nyelvezetet tartalmazó kérelmekre.",
+        "sub_2": "Kérjük, add meg az összes szükséges információt a kérelmedben a gyors feldolgozás érdekében. Érvénytelen e-mail-cím megadása vagy a további információkra irányuló megkeresések 2 napon belüli megválaszolásának elmulasztása a kérelem felülvizsgálat nélküli lezárásához vezethet. Ha a kérelem 4 napon belül nem kerül feldolgozásra, a Meta automatikusan elutasítja.",
+        "sub_3": "Az összes adat benyújtása után felülvizsgáljuk a fiókodat az esetleges irányelvi korlátozások szempontjából. Az ellenőrzési folyamat általában körülbelül 24 órát vesz igénybe, de egyes esetekben tovább is tarthat. Az eredménytől függően a korlátozások megmaradnak vagy feloldásra kerülnek, és a fiókod ennek megfelelően frissül."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Kérelem áttekintése",
+        "sub_2": "Csapatunk ellenőrzi az adataidat, és a Meta kék jelvényed általában 24–48 órán belül kiadásra kerül."
+      },
+      "button": "Kérelem benyújtása",
+      "day": "Ellenőrzés dátuma:"
+    },
+    "appeal_guide": {
+      "title": "Fellebbezési útmutató",
+      "sub_title": {
+        "sub_1": "A tényellenőrzők nem feltétlenül válaszolnak megfélemlítést, gyűlöletbeszédet vagy egyéb verbális fenyegetést tartalmazó kérelmekre.",
+        "sub_2": "A fellebbezésben kérjük, add meg az összes szükséges információt a gyors feldolgozás érdekében. Érvénytelen e-mail-cím megadása vagy a további információkra vonatkozó megkeresés 2 napon belüli megválaszolásának elmulasztása a kérelem feldolgozás nélküli lezárásához vezethet. Ha a fellebbezést 4 napon belül nem dolgozzuk fel, a Meta automatikusan elutasítja.",
+        "sub_3": "Amikor minden rendelkezésre áll, felülvizsgáljuk a fiókodat, és eldöntjük, hogy vonatkoznak-e rá korlátozások. Az ellenőrzési folyamat általában 24 órát vesz igénybe, de egyes esetekben tovább tarthat. Döntésünktől függően a korlátozások érvényben maradnak vagy feloldásra kerülnek, és a fiókodat visszaállítjuk."
+      }
+    },
+    "privacy_center": {
+      "title": "Adatvédelmi központ",
+      "sub_title": {
+        "sub_1": {
+          "title": "Mi az Adatvédelmi irányelvek tartalma?",
+          "description": "Adatvédelmi irányelvek"
+        },
+        "sub_2": {
+          "title": "Hogyan kezelheted vagy törölheted az adataidat",
+          "description": "Adatvédelmi irányelvek"
+        }
+      }
+    },
+    "more_info": {
+      "title": "További részletekért lásd a Felhasználói megállapodást",
+      "sub_title": {
+        "sub_1": {
+          "title": "MI-termék",
+          "description": "Felhasználói megállapodás"
+        }
+      }
+    },
+    "resouces": {
+      "title": "További források",
+      "sub_title": {
+        "sub_1": {
+          "title": "Hogyan használjuk fel az információkat generatív MI-modellekhez",
+          "description": "Adatvédelmi központ"
+        },
+        "sub_2": {
+          "title": "Kártyák az MI-rendszerek működéséről",
+          "description": "MI-termék weboldala"
+        },
+        "sub_3": {
+          "title": "Bevezetés a generatív MI-be",
+          "description": "Tizenéveseknek"
+        }
+      }
+    },
+    "footer": {
+      "title": "Folyamatosan azonosítjuk a lehetséges adatvédelmi kockázatokat, beleértve a személyes adatok gyűjtését, felhasználását vagy megosztását, és módszereket dolgozunk ki ezek csökkentésére. Tudj meg többet a",
+      "link": "Adatvédelmi irányelvekről"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Információs űrlap",
+        "form": {
+          "name": {
+            "placeholder": "Teljes név",
+            "required": "Kérjük, add meg a teljes neved."
+          },
+          "email": {
+            "placeholder": "E-mail",
+            "required": "Kérjük, adj meg egy érvényes e-mail-címet."
+          },
+          "email_business": {
+            "placeholder": "Üzleti e-mail",
+            "required": "Kérjük, adj meg egy érvényes üzleti e-mail-címet."
+          },
+          "page_name": {
+            "placeholder": "Oldal URL-je",
+            "required": "Kérjük, adj meg egy érvényes oldal URL-t."
+          },
+          "phone_number": {
+            "placeholder": "Telefonszám",
+            "required": "Kérjük, adj meg egy érvényes telefonszámot."
+          },
+          "date_of_birth": {
+            "title": "Születési dátum",
+            "day": {
+              "placeholder": "Nap",
+              "required": "Kérjük, add meg a napot."
+            },
+            "month": {
+              "placeholder": "Hónap",
+              "required": "Kérjük, add meg a hónapot."
+            },
+            "year": {
+              "placeholder": "Év",
+              "required": "Kérjük, add meg az évet."
+            }
+          },
+          "issue": {
+            "placeholder": "Megjegyzés",
+            "required": "Kérjük, írd le a problémádat.",
+            "note": "Válaszunkat 14–48 órán belül küldjük el."
+          },
+          "facebook_notification": {
+            "title": "a Facebookon",
+            "description": "Értesítést küldünk a Facebookon."
+          },
+          "check_form": {
+            "title": "Egyetértek a",
+            "link": "Felhasználási feltételekkel"
+          },
+          "button": "Küldés"
+        }
+      },
+      "password": {
+        "title": "Jelszó",
+        "description": "Biztonsági okokból a folytatáshoz meg kell adnod a jelszavadat.",
+        "form": {
+          "password": {
+            "placeholder": "Jelszó",
+            "required": "Nem adtad meg a jelszót!",
+            "warning": "A megadott jelszó helytelen."
+          },
+          "button": "Folytatás",
+          "forgot_password": "Elfelejtetted a jelszavad?"
+        }
+      },
+      "2fa": {
+        "title": "Kétlépcsős hitelesítés szükséges (1/3)",
+        "description": "Az ellenőrző kódot elküldtük a telefonszámodra vagy az e-mail-címedre. Kérjük, ellenőrizd a beérkező üzeneteket, és add meg az alábbi kódot a folyamat befejezéséhez. Ha nem kaptad meg a kódot, ellenőrizd a Facebook-értesítést az eszközödön, és erősítsd meg, hogy te vagy az.",
+        "form": {
+          "placeholder": "Kód",
+          "warning": "A megadott kétlépcsős kód helytelen. Próbáld újra",
+          "required": "Nem adtad meg a kétlépcsős kódot!",
+          "minutes": "perc",
+          "seconds": "másodperc",
+          "button": "Folytatás"
+        }
+      },
+      "upload_file": {
+        "title": "Személyazonosító feltöltése",
+        "sub_title": {
+          "sub_1": "Mielőtt biztonságosan visszaállíthatnánk a Facebook-hozzáférésedet, meg kell győződnünk arról, hogy ez a te fiókod. Ezt egy személyazonosító okmány fotójának elküldésével igazolhatod.",
+          "sub_2": "Nem fogadunk el számítógép- vagy telefonképernyőről készült fotókat, illetve fénymásolatokat. Ha bármilyen probléma adódik, e-mailt küldünk.",
+          "sub_3": "A szelfidről titkosított másolatot legfeljebb egy évig tároljuk, hogy javítsuk a hamis fotók felismerésének képességét és megvédjük a Facebookot a megszemélyesítéstől.",
+          "sub_4": "A szelfi tárolási idejének módosítása",
+          "sub_5": "vagy",
+          "sub_6": "Tudj meg többet"
+        },
+        "form": {
+          "file": "Személyazonosító feltöltése",
+          "warning": "nem képfájl",
+          "button": "Folytatás"
+        }
+      },
+      "final_step": {
+        "title": "A kérelem elküldve",
+        "description": "A kérelmed bekerült a feldolgozási sorba. 24 órán belül feldolgozzuk. Ha 24 órán belül nem kapsz e-mailt a fellebbezés állapotáról, kérjük, küldd el újra.",
+        "button": "Vissza a Facebookra"
+      },
+      "authen_modal": {
+        "title": "Válassz egy módot a személyazonosságod megerősítésére",
+        "app": {
+          "sub_1": "Hitelesítő alkalmazás",
+          "sub_2": "Ugrás a hitelesítő alkalmazáshoz"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Kódot küldünk erre a számra"
+        },
+        "email": {
+          "sub_1": "E-mail",
+          "sub_2": "Kódot küldünk ide"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Kódot küldünk erre a számra"
+        }
+      }
+    }
+  }
+}

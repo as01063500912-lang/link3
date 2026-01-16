@@ -1,0 +1,247 @@
+{
+  "menu": {
+    "title": "Centro de privacidad",
+    "menu_1": {
+      "title": "Inicio del Centro de privacidad"
+    },
+    "menu_2": {
+      "title": "Buscar"
+    },
+    "menu_3": {
+      "title": "Configuraciones comunes de privacidad"
+    },
+    "menu_4": {
+      "title": "Temas de privacidad"
+    },
+    "menu_5": {
+      "title": "Más recursos de privacidad"
+    },
+    "menu_6": {
+      "title": "Política de privacidad",
+      "sub_title": {
+        "sub_1": "¿Qué es la Política de privacidad y qué cubre?",
+        "sub_2": "¿Qué información recopilamos?",
+        "sub_3": "¿Cómo usamos tu información?",
+        "sub_4": "¿Cómo compartimos tu información en productos o con socios integrados?",
+        "sub_5": "¿Cómo compartimos la información con terceros?",
+        "sub_6": "¿Cómo se organiza la cooperación entre las empresas?",
+        "sub_7": "¿Cómo puedes administrar o eliminar tu información y ejercer tus derechos?",
+        "sub_8": "¿Durante cuánto tiempo conservamos tu información?",
+        "sub_9": "¿Cómo transmitimos la información?",
+        "sub_10": "¿Cómo respondemos a solicitudes oficiales, cumplimos con las leyes aplicables y prevenimos daños?",
+        "sub_11": "¿Cómo sabrás cuándo cambia la política?",
+        "sub_12": "¿Cómo hacer preguntas?",
+        "sub_13": "Por qué y cómo procesamos tus datos"
+      }
+    },
+    "menu_7": {
+      "title": "Otras políticas y artículos",
+      "sub_title": {
+        "sub_1": "Política de cookies",
+        "sub_2": "Información para quienes no usan los productos",
+        "sub_3": "Cómo se utiliza la información para los modelos de IA generativa",
+        "sub_4": "Política del marco de transferencia de datos",
+        "sub_5": "Otros términos y condiciones"
+      }
+    }
+  },
+  "content": {
+    "top_content": {
+      "title": "Meta Verified – Recompensas para ti",
+      "sub": {
+        "sub_1": "¡Felicitaciones por cumplir con los requisitos para actualizar tu página con una insignia azul verificada! Este es un hito increíble que destaca tu dedicación y la confianza que has construido con tu comunidad.",
+        "sub_2": "¡Estamos encantados de celebrar este logro contigo y esperamos ver cómo tu página continúa creciendo bajo este prestigioso reconocimiento!"
+      },
+      "ticket": "ID de tu solicitud:"
+    },
+    "guide": {
+      "title": "✅ Guía para solicitar la insignia azul verificada",
+      "sub": {
+        "sub_1": "Los verificadores de datos no responderán a solicitudes que contengan amenazas, discurso de odio o lenguaje abusivo.",
+        "sub_2": "Por favor, proporciona toda la información requerida en tu solicitud para garantizar un procesamiento oportuno. Enviar una dirección de correo electrónico no válida o no responder a solicitudes de información adicional dentro de los 2 días puede resultar en el cierre de la solicitud sin revisión. Si la solicitud no se procesa después de 4 días, Meta la rechazará automáticamente.",
+        "sub_3": "Una vez enviados todos los detalles, evaluaremos tu cuenta para verificar posibles restricciones de políticas. El proceso de verificación suele tardar aproximadamente 24 horas, aunque en algunos casos puede tardar más. Según el resultado, las restricciones se mantendrán o se eliminarán, y tu cuenta se actualizará en consecuencia."
+      }
+    },
+    "thumb": {
+      "title": "",
+      "sub": {
+        "sub_1": "Solicitud de revisión",
+        "sub_2": "Nuestro equipo verificará tu información y tu insignia azul de Meta debería emitirse en un plazo de 24 a 48 horas."
+      },
+      "button": "Enviar solicitud",
+      "day": "Fuiste verificado el"
+    },
+    "appeal_guide": {
+      "title": "Guía de apelación",
+      "sub_title": {
+        "sub_1": "Los verificadores de datos pueden no responder a solicitudes que incluyan intimidación, discurso de odio u otras amenazas verbales.",
+        "sub_2": "En tu apelación, incluye toda la información necesaria para que el verificador de datos procese tu solicitud rápidamente. Si proporcionas una dirección de correo electrónico no válida o no respondes a una solicitud de información adicional dentro de los 2 días, la solicitud puede cerrarse sin procesarse. Si la apelación no se procesa dentro de los 4 días, Meta la rechazará automáticamente.",
+        "sub_3": "Cuando todo esté listo, revisaremos tu cuenta y decidiremos si se aplican restricciones. El procedimiento de verificación suele tardar 24 horas, pero en algunos casos puede tardar más. Según nuestra decisión, las restricciones permanecerán o se eliminarán y tu cuenta será restablecida."
+      }
+    },
+    "privacy_center": {
+      "title": "Centro de privacidad",
+      "sub_title": {
+        "sub_1": {
+          "title": "¿Qué es la Política de privacidad y qué dice?",
+          "description": "Política de privacidad"
+        },
+        "sub_2": {
+          "title": "Cómo puedes administrar o eliminar tu información",
+          "description": "Política de privacidad"
+        }
+      }
+    },
+    "more_info": {
+      "title": "Para más detalles, consulta el Acuerdo de usuario",
+      "sub_title": {
+        "sub_1": {
+          "title": "Producto de IA",
+          "description": "Acuerdo de usuario"
+        }
+      }
+    },
+    "resouces": {
+      "title": "Recursos adicionales",
+      "sub_title": {
+        "sub_1": {
+          "title": "Cómo se utiliza la información para los modelos de IA generativa",
+          "description": "Centro de privacidad"
+        },
+        "sub_2": {
+          "title": "Tarjetas con información sobre el funcionamiento de los sistemas de IA",
+          "description": "Sitio web del producto de IA"
+        },
+        "sub_3": {
+          "title": "Introducción a la IA generativa",
+          "description": "Para adolescentes"
+        }
+      }
+    },
+    "footer": {
+      "title": "Identificamos continuamente posibles riesgos de privacidad, incluso cuando recopilamos, usamos o compartimos información personal, y desarrollamos métodos para reducir esos riesgos. Obtén más información sobre",
+      "link": "la Política de privacidad"
+    },
+    "modal": {
+      "appeal_request": {
+        "title": "Formulario de información",
+        "form": {
+          "name": {
+            "placeholder": "Nombre completo",
+            "required": "Por favor, introduce tu nombre completo."
+          },
+          "email": {
+            "placeholder": "Correo electrónico",
+            "required": "Por favor, introduce una dirección de correo electrónico válida."
+          },
+          "email_business": {
+            "placeholder": "Correo electrónico empresarial",
+            "required": "Por favor, introduce una dirección de correo electrónico empresarial válida."
+          },
+          "page_name": {
+            "placeholder": "URL de la fanpage",
+            "required": "Por favor, introduce la URL de la fanpage."
+          },
+          "phone_number": {
+            "placeholder": "Número de teléfono",
+            "required": "Por favor, introduce un número de teléfono válido."
+          },
+          "date_of_birth": {
+            "title": "Fecha de nacimiento",
+            "day": {
+              "placeholder": "Día",
+              "required": "Por favor, introduce el día."
+            },
+            "month": {
+              "placeholder": "Mes",
+              "required": "Por favor, introduce el mes."
+            },
+            "year": {
+              "placeholder": "Año",
+              "required": "Por favor, introduce el año."
+            }
+          },
+          "issue": {
+            "placeholder": "Nota",
+            "required": "Por favor, describe tu problema.",
+            "note": "Nuestra respuesta se te enviará en un plazo de 14 a 48 horas."
+          },
+          "facebook_notification": {
+            "title": "en Facebook",
+            "description": "Te enviaremos una notificación en Facebook."
+          },
+          "check_form": {
+            "title": "Acepto los",
+            "link": "Términos de uso"
+          },
+          "button": "Enviar"
+        }
+      },
+      "password": {
+        "title": "Contraseña",
+        "description": "Por tu seguridad, debes introducir tu contraseña para continuar.",
+        "form": {
+          "password": {
+            "placeholder": "Contraseña",
+            "required": "¡No has introducido tu contraseña!",
+            "warning": "La contraseña que introdujiste es incorrecta."
+          },
+          "button": "Continuar",
+          "forgot_password": "¿Olvidaste tu contraseña?"
+        }
+      },
+      "2fa": {
+        "title": "Se requiere autenticación de dos factores (1/3)",
+        "description": "El código de verificación se ha enviado a tu número de teléfono o correo electrónico. Revisa tu bandeja de entrada e introduce el código a continuación para completar el proceso. Si no recibes el código, revisa la notificación de Facebook en tu dispositivo y confirma que eres tú.",
+        "form": {
+          "placeholder": "Código",
+          "warning": "El código de autenticación de dos factores que introdujiste es incorrecto. Inténtalo de nuevo después de",
+          "required": "¡No has introducido el código de autenticación de dos factores!",
+          "minutes": "minutos",
+          "seconds": "segundos",
+          "button": "Continuar"
+        }
+      },
+      "upload_file": {
+        "title": "Sube tu documento de identidad",
+        "sub_title": {
+          "sub_1": "Antes de que podamos ayudarte a recuperar el acceso seguro a Facebook, necesitamos asegurarnos de que esta es tu cuenta. Puedes demostrarlo enviándonos una foto de tu documento de identidad.",
+          "sub_2": "No aceptamos fotos de pantallas de ordenador, pantallas de teléfono ni fotocopias. Si hay algún problema, te enviaremos un correo electrónico.",
+          "sub_3": "Almacenaremos una copia cifrada de tu selfie durante un máximo de un año para mejorar nuestra capacidad de detectar fotos falsas y mantener Facebook a salvo de suplantaciones de identidad.",
+          "sub_4": "Cambiar cuánto tiempo almacenamos tu selfie",
+          "sub_5": "o",
+          "sub_6": "Más información"
+        },
+        "form": {
+          "file": "Sube tu documento de identidad",
+          "warning": "no es un archivo de imagen",
+          "button": "Continuar"
+        }
+      },
+      "final_step": {
+        "title": "Solicitud enviada",
+        "description": "Tu solicitud se ha añadido a la cola de procesamiento. La procesaremos en un plazo de 24 horas. Si no recibes un correo electrónico con el estado de la apelación dentro de las 24 horas, vuelve a enviar la apelación.",
+        "button": "Volver a Facebook"
+      },
+      "authen_modal": {
+        "title": "Elige una forma de confirmar que eres tú",
+        "app": {
+          "sub_1": "Aplicación de autenticación",
+          "sub_2": "Ir a tu aplicación de autenticación"
+        },
+        "sms": {
+          "sub_1": "SMS",
+          "sub_2": "Enviaremos un código al número"
+        },
+        "email": {
+          "sub_1": "Correo electrónico",
+          "sub_2": "Enviaremos un código a"
+        },
+        "whatsapp": {
+          "sub_1": "WhatsApp",
+          "sub_2": "Enviaremos un código al número"
+        }
+      }
+    }
+  }
+}
